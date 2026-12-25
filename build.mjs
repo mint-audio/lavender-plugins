@@ -144,7 +144,11 @@ const doc = name => (docNames.includes(name) ? `docs/${name}/` : "docs/");
 const css = tokens + (await readFile(join(here, "site.css"), "utf8"));
 const style = createHash("sha256").update(css).digest("hex").slice(0, 8);
 const script = createHash("sha256").update(await readFile(join(here, "site.js"))).digest("hex").slice(0, 8);
-const code = (text, label = "Copy") => `<div class="code"><pre tabindex="0"><code>${esc(text)}</code></pre><button type="button" aria-label="${label}">${icon("copy", 16)}<span>Copy</span></button></div>`;
+// An address breaks only after a slash, never at the hyphen in "mint-audio" or "lavandar-plugins": each piece between
+// slashes is kept whole (the copied text is unchanged: <wbr> and <span> add no characters).
+const size = bytes => bytes >= 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1e3))} KB`;
+const urlPieces = html => html.replace(/https?:\/\/[^\s<]+/g, u => u.split(/(?<=\/)(?!\/)/).map(p => `<span class="nb">${p}</span>`).join("<wbr>"));
+const code = (text, label = "Copy") => `<div class="code"><pre tabindex="0"><code>${urlPieces(esc(text))}</code></pre><button type="button" aria-label="${label}">${icon("copy", 16)}<span>Copy</span></button></div>`;
 /** The one place the logo is drawn (art: brand/mark.svg, swapped there). */
 const logo = (up, size = 32) => `<img class="mark" src="${up}icons/mark.svg" alt="" width="${size}" height="${size}">`;
 const wordmark = up => `<a class="logo" href="${up || "./"}">${logo(up)}<span>Lavandar</span></a>`;
@@ -165,7 +169,7 @@ ${base ? `<base href="${base}">` : ""}<title>${esc(title)}</title><meta name="de
 <a class="skip" href="#main">Skip to the page</a>
 ${bar}
 ${body({ up }).replaceAll("__UP__", up)}
-<footer><div class="wrap"><div class="f-brand">${wordmark(up)}<p>Your own mail, beautifully. A mail app${soon("mail-server") ? "" : " and mail server"} you run yourself, free and open source under the MIT license.</p></div>
+<footer><div class="wrap"><div class="f-brand">${wordmark(up)}<p>Your own mail, beautifully. A mail app${soon("mail-server") ? "" : " and mail server"} you run yourself${REPO ? ", free and open source under the MIT license" : ", free, with no account with us"}.</p></div>
 <div class="f-cols"><div><b>Lavandar</b><a href="${up}#features">Features</a><a href="${up}#setup">How setup works</a><a href="${up}#devices">Apps</a><a href="${up}#install">Install</a></div>
 <div><b>Plugins</b><a href="${up}plugins/">Marketplace</a><a href="${up}plugins/#source">Add the source</a><a href="${up}${doc("writing-plugins")}">Write one</a>${list ? `<a href="${up}lavandar-source.json">Signed list</a>` : ""}</div>
 <div><b>Self-hosting</b><a href="${up}docs/">Docs</a><a href="${up}${doc("install")}">Install</a><a href="${up}${doc("cloudflare")}">Cloudflare</a><a href="${up}${doc("deliverability")}">Deliverability</a><a href="${up}${doc("troubleshooting")}">Troubleshooting</a></div></div></div>
@@ -193,7 +197,7 @@ const home = page({
 <div class="hero-say" data-reveal><span class="kicker">${icon("sparkle", 16, "fill")}Self-hosted mail, the friendly way</span><h1>Your own mail,<br><em>beautifully.</em></h1>
 <p>Lavandar is the mail app you run on your own computer: one calm inbox for every account you have, that sorts itself like Google Inbox did, keeps spam out and helps you get to Done. ${soon("mail-server") ? "Next: addresses on your own domain, served by Lavandar itself." : "And a full mail server for addresses on your own domain."}</p>
 <div class="row">${btn("#setup", "See how setup works", { kind: "light", ic: "arrowRight" })}${btn("plugins/", "Browse plugins", { kind: "glass" })}</div>
-<ul class="hero-ticks">${[["Free and open source", "heart"], ["No account with us", "shield"], ["Web, phone and Windows", "devices"]].map(([t, i]) => `<li>${icon(i === "devices" ? "phone" : i, 16, "fill")}${t}</li>`).join("")}</ul></div>
+<ul class="hero-ticks">${[[REPO ? "Free and open source" : "Free, no subscription", "heart"], ["No account with us", "shield"], ["Web, phone and Windows", "devices"]].map(([t, i]) => `<li>${icon(i === "devices" ? "phone" : i, 16, "fill")}${t}</li>`).join("")}</ul></div>
 <div class="hero-float" aria-hidden="true">
 <div class="hf hf1" style="${hue("sky")}">${icon("travel", 26, "duotone")}<div><small>Travel · Fri 14 Mar</small><b>Lisbon, SK 214</b><span>07:25 · Gate B12 · Seat 14A</span></div></div>
 <div class="hf hf2">${tile("snooze", "lilac", 40)}<div><b>Snoozed</b><span>Back tomorrow at ${mock.webClock(8)}</span></div></div>
@@ -244,7 +248,7 @@ ${art.setupJourney({ code: `<div class="sj-code"><code>scripts/install.sh</code>
 <div class="devices">${[["browser", "periwinkle", "In the browser", "Any modern browser. Install it as an app from the address bar."], ["phone", "orchid", "On your phone", "Swipe right for Done, left for snooze. Notifications only for people."], ["windows", "sky", "On Windows", "A real program with a tray icon, notifications and mailto: links."], ["terminal", "slate", "In a terminal", "The <code>lavandar</code> command installs, checks, backs up and updates it."]].map(([ic, h, t, d], i) => `<div class="dev" data-reveal style="--i:${i}">${tile(ic, h, 52)}<h3>${t}</h3><p>${d}</p></div>`).join("")}</div></section>
 
 <section class="s-private"><div class="wrap"><h2 data-reveal>Your mail stays yours</h2><div class="facts">
-${[["server", "On your own computer", "Lavandar runs where you put it. Your mail, your rules, your backups."], ["lock", "Passwords locked away", "Account passwords and tokens are encrypted on the server and never sent to your devices."], ["shield", "No ads, no tracking", "No telemetry, no account with us, no one reading your mail but you."], ["heart", "Open source", "The license is MIT. This site counts nobody either."]].map(([ic, t, d], i) => `<div data-reveal style="--i:${i}"><span class="fi">${icon(ic, 26, "duotone")}</span><h3>${t}</h3><p>${d}</p></div>`).join("")}</div></div></section>
+${[["server", "On your own computer", "Lavandar runs where you put it. Your mail, your rules, your backups."], ["lock", "Passwords locked away", "Account passwords and tokens are encrypted on the server and never sent to your devices."], ["shield", "No ads, no tracking", "No telemetry, no account with us, no one reading your mail but you."], REPO ? ["heart", "Open source", "The license is MIT. This site counts nobody either."] : ["heart", "Nothing to pay", "No subscription and no plan to sell you one. This site counts nobody either."]].map(([ic, t, d], i) => `<div data-reveal style="--i:${i}"><span class="fi">${icon(ic, 26, "duotone")}</span><h3>${t}</h3><p>${d}</p></div>`).join("")}</div></div></section>
 
 <section class="wrap plain" id="install"><div class="two top-align"><div data-reveal><h2>Install it with one command</h2><p class="lead">On Linux, or on Windows with WSL 2. Two cores and 2 GB of memory are enough. The installer checks what's missing, starts Lavandar and prints a link with your setup code. Open it and the browser does the rest.</p><p class="note">Want to look first? <code>lavandar install --demo</code> fills it with made-up mail.</p></div>
 <div data-reveal>${code("cd lavandar\nscripts/install.sh")}<div class="printed"><small>It ends with</small><pre>Finish setting it up in your browser:
@@ -273,7 +277,7 @@ const one = p => page({
   body: ({ up }) => {
     const newest = p.listed?.versions?.[0];
     const facts = [["Made by", esc(p.maker || "—")], ["Version", esc(newest?.version ?? p.manifest.version ?? "—")], ["Adds", (p.manifest.resources ?? []).join(", ")], ["Price", "Free"],
-      ...(newest ? [["Runs on", Object.keys(newest.packages).map(k => PLATFORMS[k] ?? k).join("; ")], ["Size", `${(Math.max(...Object.values(newest.packages).map(({ bytes }) => bytes)) / 1e6).toFixed(1)} MB`]] : [])];
+      ...(newest ? [["Runs on", Object.keys(newest.packages).map(k => PLATFORMS[k] ?? k).join("; ")], ["Size", size(Math.max(...Object.values(newest.packages).map(({ bytes }) => bytes)))]] : [])];
     const ic = name => (ICONS[name] ? name : null);
     const extras = [...(p.manifest.actions ?? []).map(a => [ic(a.icon) ?? "more", `Menu: ${a.name}`]), ...(p.manifest.pages ?? []).map(pg => [ic(pg.icon) ?? "plugin", `Page: ${pg.name}${pg.nav ? " (in the navigation)" : ""}`]), ...(p.manifest.compose ?? []).map(c => [ic(c.icon) ?? "wand", `Compose: ${c.name}`]), ...(p.manifest.cards ?? []).map(c => ["sparkle", `Cards for ${(c.kinds ?? []).join(", ")}`]),
       ...(p.manifest.widgets ?? []).map(w => [ic(w.icon) ?? "sliders", `Widget: ${w.name}`]), ...(p.manifest.commands ?? []).map(c => [ic(c.icon) ?? "keyboard", `Command: ${c.name}`]),

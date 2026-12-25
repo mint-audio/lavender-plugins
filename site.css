@@ -307,7 +307,7 @@ html:not(.js) .seg{display:none}
 .pteaser a{display:flex;align-items:center;gap:16px;background:var(--surface);border-radius:22px;padding:14px 18px 14px 14px;text-decoration:none;box-shadow:var(--shadow-card);transition:transform .4s var(--spring-bouncy),box-shadow .2s}
 .pteaser a:hover{transform:translateX(6px);box-shadow:var(--shadow-pop)}.pteaser a>.ic{color:var(--text-3);transition:transform .4s var(--spring-bouncy),color .2s}.pteaser a:hover>.ic{color:var(--accent);transform:translateX(3px)}
 .ptile{border-radius:28%;flex:none}
-.pteaser span{flex:1;display:flex;flex-direction:column}.pteaser b{font-weight:750}.pteaser small{color:var(--text-2);font-size:15px}
+.pteaser a>span{flex:1;display:flex;flex-direction:column}.pteaser b{font-weight:750}.pteaser small{color:var(--text-2);font-size:15px}
 
 .s-private{background:radial-gradient(80% 120% at 100% 0,#2c2275,transparent 60%),#14112e;color:var(--iris-200);padding-block:var(--sec-in);margin-top:var(--sec)}
 .s-private h2,.s-private h3{color:#fff}
@@ -536,7 +536,7 @@ footer .fine-w{display:block;padding-block:0 32px}footer .fine{display:flex;flex
 .su-two .say>.h-mid{margin-top:0}
 
 /* plugins teaser and the source */
-.src-mini{background:var(--surface);border-radius:22px;padding:16px 18px;box-shadow:var(--shadow-card)}.src-mini small{font-weight:700;color:var(--text-2);font-size:14px}.src-mini .code{margin-top:8px}
+.src-mini{background:var(--surface);border-radius:22px;padding:16px 18px;box-shadow:var(--shadow-card)}.src-mini small{font-weight:700;color:var(--text-2);font-size:14px}.src-mini .code{margin-top:8px}.src-mini .code pre{font-size:13px;padding:15px 14px 15px 16px}
 .code pre code{overflow-wrap:anywhere}
 .perms{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.perms span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--text-2);background:var(--surface-2);padding:4px 9px;border-radius:99px}
 @media (prefers-color-scheme:dark){.perms span{background:var(--surface-3)}}
@@ -599,3 +599,4 @@ footer .fine-w{display:block;padding-block:0 32px}footer .fine{display:flex;flex
 .joys{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 28px}.joys li{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;padding:7px 14px 7px 8px;border-radius:99px;background:var(--surface);box-shadow:var(--shadow-card)}
 @media (prefers-reduced-motion:reduce){.js .in .gd-sprig.on{animation:none}}
 @media (max-width:600px){.ma-import{flex-wrap:wrap}.ma-import>div{flex:1 1 calc(100% - 40px)}.ma-import .soon{margin-left:32px}.ma-import small{white-space:normal}}
+.code pre .nb{display:inline;flex:none;white-space:nowrap}
