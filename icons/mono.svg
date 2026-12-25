@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Lavender">
+  <title>Lavender</title>
+  <!-- one colour: notification icons, themed Android icons, print -->
+  <g transform="translate(-258 -168.4) scale(1.4)">
+    <path d="M380 272V700H720" fill="none" stroke="currentColor" stroke-width="136" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M624 236C752 292 776 432 708 540C580 484 556 344 624 236Z" fill="currentColor"/>
+  </g>
+</svg>
