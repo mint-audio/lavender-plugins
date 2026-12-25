@@ -291,6 +291,13 @@ const says = {
   "may:mail:self": "Can put messages in your own inbox.",
   "may:domains:read": "Can see your domains' health.",
   "may:aliases": "Can make addresses for you on your domains, and retire them.",
+  "may:suite:sage": "Can use your key for Sage and act there as you.",
+  "may:suite:mango": "Can use your key for Mango and act there as you.",
+  "may:suite:melon": "Can use your key for Melon and act there as you.",
+  "may:suite:squash": "Can use your key for Squash and act there as you.",
+  "may:suite:nettle": "Can use your key for Nettle and act there as you.",
+  "may:suite:clove": "Can use your key for Clove and act there as you.",
+  "may:suite:cherry": "Can use your key for Cherry and act there as you.",
   "kind:program": "Runs as a program on your server, with the same rights as Lavender. It comes signed.",
   "kind:web": "Lives at a web address. Lavender talks to it over HTTPS only, and only to send what is listed here.",
 };
@@ -306,7 +313,7 @@ const chips = {
   "resource:events": ["lightning", "Hears events"], "resource:schedule": ["clock", "Timed jobs"], "resource:widget": ["sliders", "Widget"],
   "resource:panel": ["settings", "Settings panel"], "resource:command": ["keyboard", "Commands"], "resource:scene": ["image", "Scenes"],
   "resource:theme": ["palette", "Themes"], "resource:sounds": ["sparkle", "Sounds"], "resource:relay": ["sent", "Sends mail"], "resource:screen": ["filter", "Screens senders"],
-  "may:inbox:hold": ["clock", "Holds mail"], "may:mail:self": ["inbox", "Writes to you"], "may:domains:read": ["globe", "Domain health"], "may:aliases": ["at", "Makes addresses"], "kind:program": ["server", "Runs on your server"], "kind:web": ["globe", "Web address"],
+  "may:inbox:hold": ["clock", "Holds mail"], "may:mail:self": ["inbox", "Writes to you"], "may:domains:read": ["globe", "Domain health"], "may:aliases": ["at", "Makes addresses"], "may:suite:sage": ["link", "Works with Sage"], "may:suite:mango": ["link", "Works with Mango"], "may:suite:melon": ["link", "Works with Melon"], "may:suite:squash": ["link", "Works with Squash"], "may:suite:nettle": ["link", "Works with Nettle"], "may:suite:clove": ["link", "Works with Clove"], "may:suite:cherry": ["link", "Works with Cherry"], "kind:program": ["server", "Runs on your server"], "kind:web": ["globe", "Web address"],
 };
 /** [icon, label] chips for a plugin's permissions (page permissions fold into "Own pages"). */
 export const chipsFor = keys => keys.filter(k => chips[k]).map(k => chips[k]);
