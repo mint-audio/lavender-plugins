@@ -1,0 +1,4 @@
+signed/
+dist/
+node_modules/
+*.key

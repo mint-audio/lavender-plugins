@@ -1,0 +1,61 @@
+{
+ "steps": [
+  {
+   "id": "welcome",
+   "label": "Welcome"
+  },
+  {
+   "id": "code",
+   "label": "Setup code"
+  },
+  {
+   "id": "admin",
+   "label": "Your account"
+  },
+  {
+   "id": "access",
+   "label": "Access"
+  },
+  {
+   "id": "accounts",
+   "label": "Mail"
+  },
+  {
+   "id": "preferences",
+   "label": "Make it yours"
+  },
+  {
+   "id": "done",
+   "label": "Done"
+  }
+ ],
+ "choices": [
+  {
+   "id": "local",
+   "icon": "monitor",
+   "tint": "periwinkle",
+   "title": "Just this computer"
+  },
+  {
+   "id": "network",
+   "icon": "link",
+   "tint": "mint",
+   "title": "My home network"
+  },
+  {
+   "id": "cloudflare",
+   "icon": "cloud",
+   "tint": "orchid",
+   "title": "Anywhere, with Cloudflare",
+   "badge": "Recommended"
+  },
+  {
+   "id": "proxy",
+   "icon": "globe",
+   "tint": "sky",
+   "title": "My own reverse proxy"
+  }
+ ],
+ "heading": "Where will you open Lavandar?",
+ "minutes": "five"
+}
