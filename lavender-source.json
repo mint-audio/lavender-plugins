@@ -3,7 +3,7 @@
   "name": "Lavender",
   "description": "Plugins made by the people who make Lavender.",
   "key": "5BpoIMhBQ6xmWGQLPQ2/PgMegD/gPO6Ir3rB1SDkXvo=",
-  "serial": 1798178171,
+  "serial": 1798184100,
   "plugins": [
     {
       "id": "attachments",
@@ -643,6 +643,45 @@
       ]
     },
     {
+      "id": "mango",
+      "name": "Mango",
+      "description": "Add a meeting room to the mail you are writing, or start a call about a conversation. The room's link goes into the mail, and you get your own link as host. Needs a Mango on your server.",
+      "maker": "Lavender",
+      "icon": "mango/icon.svg",
+      "resources": [
+        "compose",
+        "action"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "mango/mango-1.0.0-linux-aarch64.lavenderplugin",
+              "bytes": 8359,
+              "sha256": "d0121e8fa5e19a768841a542a7aa7265606f8429c5b1ef965c4feb2cba47a522"
+            },
+            "linux-x86_64": {
+              "file": "mango/mango-1.0.0-linux-x86_64.lavenderplugin",
+              "bytes": 8359,
+              "sha256": "d0121e8fa5e19a768841a542a7aa7265606f8429c5b1ef965c4feb2cba47a522"
+            },
+            "macos-aarch64": {
+              "file": "mango/mango-1.0.0-macos-aarch64.lavenderplugin",
+              "bytes": 8359,
+              "sha256": "d0121e8fa5e19a768841a542a7aa7265606f8429c5b1ef965c4feb2cba47a522"
+            },
+            "macos-x86_64": {
+              "file": "mango/mango-1.0.0-macos-x86_64.lavenderplugin",
+              "bytes": 8359,
+              "sha256": "d0121e8fa5e19a768841a542a7aa7265606f8429c5b1ef965c4feb2cba47a522"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "masked",
       "name": "Masked addresses",
       "description": "Make an address like quiet-otter-42@yourdomain for every site, see which ones leak, and retire them in one tap. Needs a mailbox on a domain this server hosts.",
@@ -712,6 +751,45 @@
       ]
     },
     {
+      "id": "melon",
+      "name": "Melon",
+      "description": "Show a conversation to a channel in Melon, your own team chat: the subject, who it is from, the first lines and a link back. Needs your own Melon.",
+      "maker": "Lavender",
+      "icon": "melon/icon.svg",
+      "resources": [
+        "action",
+        "panel"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "melon/melon-1.0.0-linux-aarch64.lavenderplugin",
+              "bytes": 8085,
+              "sha256": "cfa6441160e272193fdcc146321ceb385eeb189aaf71b545885a823dfe2067f8"
+            },
+            "linux-x86_64": {
+              "file": "melon/melon-1.0.0-linux-x86_64.lavenderplugin",
+              "bytes": 8085,
+              "sha256": "cfa6441160e272193fdcc146321ceb385eeb189aaf71b545885a823dfe2067f8"
+            },
+            "macos-aarch64": {
+              "file": "melon/melon-1.0.0-macos-aarch64.lavenderplugin",
+              "bytes": 8085,
+              "sha256": "cfa6441160e272193fdcc146321ceb385eeb189aaf71b545885a823dfe2067f8"
+            },
+            "macos-x86_64": {
+              "file": "melon/melon-1.0.0-macos-x86_64.lavenderplugin",
+              "bytes": 8085,
+              "sha256": "cfa6441160e272193fdcc146321ceb385eeb189aaf71b545885a823dfe2067f8"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "ms-signin",
       "name": "Microsoft sign-in",
       "description": "Sign in with Microsoft to add Outlook.com, Hotmail, Live, MSN and Microsoft 365 mail. No app passwords: Lavender signs in with OAuth and keeps the tokens encrypted on your server.",
@@ -745,6 +823,46 @@
               "file": "ms-signin/ms-signin-1.0.1-macos-x86_64.lavenderplugin",
               "bytes": 10477,
               "sha256": "e05a6f9e3293bec85a62707de87e2b44ca918be58691e63fa2427354a1962e64"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "description": "Turn an alert mail into an incident in Nettle, and see what is down beside your inbox. Needs your own Nettle.",
+      "maker": "Lavender",
+      "icon": "nettle/icon.svg",
+      "resources": [
+        "action",
+        "widget",
+        "panel"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "nettle/nettle-1.0.0-linux-aarch64.lavenderplugin",
+              "bytes": 7693,
+              "sha256": "367a83f6d95f2d78c48a5057dd14d8fffca10d2183d4fd784de111420e5d74ab"
+            },
+            "linux-x86_64": {
+              "file": "nettle/nettle-1.0.0-linux-x86_64.lavenderplugin",
+              "bytes": 7693,
+              "sha256": "367a83f6d95f2d78c48a5057dd14d8fffca10d2183d4fd784de111420e5d74ab"
+            },
+            "macos-aarch64": {
+              "file": "nettle/nettle-1.0.0-macos-aarch64.lavenderplugin",
+              "bytes": 7693,
+              "sha256": "367a83f6d95f2d78c48a5057dd14d8fffca10d2183d4fd784de111420e5d74ab"
+            },
+            "macos-x86_64": {
+              "file": "nettle/nettle-1.0.0-macos-x86_64.lavenderplugin",
+              "bytes": 7693,
+              "sha256": "367a83f6d95f2d78c48a5057dd14d8fffca10d2183d4fd784de111420e5d74ab"
             }
           }
         }
@@ -998,6 +1116,46 @@
       ]
     },
     {
+      "id": "sage",
+      "name": "Sage",
+      "description": "Put an invitation or a date from a mail into your calendar in Sage and see what it clashes with, and see what is next beside your inbox. Needs your own Sage.",
+      "maker": "Lavender",
+      "icon": "sage/icon.svg",
+      "resources": [
+        "action",
+        "widget",
+        "panel"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "sage/sage-1.0.0-linux-aarch64.lavenderplugin",
+              "bytes": 10840,
+              "sha256": "98f44c00b0ef5ee8c34c25a1d944222184c83bfd7f058978ed84165845f65809"
+            },
+            "linux-x86_64": {
+              "file": "sage/sage-1.0.0-linux-x86_64.lavenderplugin",
+              "bytes": 10840,
+              "sha256": "98f44c00b0ef5ee8c34c25a1d944222184c83bfd7f058978ed84165845f65809"
+            },
+            "macos-aarch64": {
+              "file": "sage/sage-1.0.0-macos-aarch64.lavenderplugin",
+              "bytes": 10840,
+              "sha256": "98f44c00b0ef5ee8c34c25a1d944222184c83bfd7f058978ed84165845f65809"
+            },
+            "macos-x86_64": {
+              "file": "sage/sage-1.0.0-macos-x86_64.lavenderplugin",
+              "bytes": 10840,
+              "sha256": "98f44c00b0ef5ee8c34c25a1d944222184c83bfd7f058978ed84165845f65809"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "screener",
       "name": "Screener",
       "description": "People who write to you for the first time wait in the Screener until you say yes. Say no and their mail stays out of sight.",
@@ -1134,6 +1292,45 @@
               "file": "sounds/sounds-1.0.1-macos-x86_64.lavenderplugin",
               "bytes": 210849,
               "sha256": "55869bbfa20b155c69bd908397c7b9b46915da1d7a41731a8cbf28831321f4ba"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "squash",
+      "name": "Squash",
+      "description": "Keep a conversation as a page in Squash, your own wiki: the subject as its title, who wrote when, and a link back to the mail. Needs your own Squash.",
+      "maker": "Lavender",
+      "icon": "squash/icon.svg",
+      "resources": [
+        "action",
+        "panel"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "squash/squash-1.0.0-linux-aarch64.lavenderplugin",
+              "bytes": 8136,
+              "sha256": "bbfa8226933a55cbab383abec6f5d22abcb561768c50141220ba2bf20ff89e33"
+            },
+            "linux-x86_64": {
+              "file": "squash/squash-1.0.0-linux-x86_64.lavenderplugin",
+              "bytes": 8136,
+              "sha256": "bbfa8226933a55cbab383abec6f5d22abcb561768c50141220ba2bf20ff89e33"
+            },
+            "macos-aarch64": {
+              "file": "squash/squash-1.0.0-macos-aarch64.lavenderplugin",
+              "bytes": 8136,
+              "sha256": "bbfa8226933a55cbab383abec6f5d22abcb561768c50141220ba2bf20ff89e33"
+            },
+            "macos-x86_64": {
+              "file": "squash/squash-1.0.0-macos-x86_64.lavenderplugin",
+              "bytes": 8136,
+              "sha256": "bbfa8226933a55cbab383abec6f5d22abcb561768c50141220ba2bf20ff89e33"
             }
           }
         }
