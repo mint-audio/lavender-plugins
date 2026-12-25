@@ -5,12 +5,14 @@
 export const words = {
   "lavandar-spam": {
     short: "Spam and phishing kept out, with the reasons in plain words.",
-    text: "Lavandar's own spam and phishing filter runs on your server. It checks who really sent each message, explains every decision in plain words, learns from Report spam and Not spam, and never sends your contacts' mail to Spam.",
+    text: "Lavandar's own spam and phishing filter runs on your server, so your mail is never sent anywhere to be judged. It checks who really sent each message, explains every decision in plain words, learns from Report spam and Not spam, and never sends your contacts' mail to Spam. It comes as one small signed program from Lavandar: install it, and it works from the first message.",
     gets: [
       ["Reasons you can read", "A banner says why a message looks like spam or phishing: a sender that isn't who it says, a link that goes somewhere else, an urgent request to sign in."],
+      ["Phishing, caught", "Lookalike addresses, a name that pretends to be your bank, links that say one place and go to another, sign-in pages off-site, \"our bank details changed\" and risky attachments."],
       ["It learns from you", "Every Report spam and Not spam teaches it, on your server only. Not spam also trusts that sender from then on."],
       ["Your contacts stay safe", "Mail from people you write to never goes to Spam on its content alone."],
       ["Checks your own mail too", "Before you send, it looks at your message the way a receiver's filter would."],
+      ["Yours to tune", "Pick how strict it is. What it learns is kept per person, on your server, and never leaves it."],
     ],
   },
   "package-tracker": {
