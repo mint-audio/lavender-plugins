@@ -1,14 +1,14 @@
 # Spam and phishing
 
-Lavandar checks every new message for spam and phishing on your own server. Nothing about your mail
+Lavender checks every new message for spam and phishing on your own server. Nothing about your mail
 is sent anywhere to be checked, and what the filter learns stays on your server.
 
 ## Who decides
 
-- **Lavandar checks who sent it.** For every incoming message it verifies DKIM, SPF, DMARC and ARC
+- **Lavender checks who sent it.** For every incoming message it verifies DKIM, SPF, DMARC and ARC
   itself, and keeps the result with the message. A message that says it is from your bank but was
   not sent by your bank's domain is caught here.
-- **A spam plugin scores it.** With the [Lavandar Spam Filter](../../plugins/lavandar-spam/) installed,
+- **A spam plugin scores it.** With the [Lavender Spam Filter](../../plugins/lavender-spam/) installed,
   each new message gets a verdict: *inbox*, *suspicious* (a warning above it) or *spam* (it moves to
   Spam, on your provider too). Without a spam plugin, your provider's Junk folder decides, as it
   always did.

@@ -1,24 +1,24 @@
-# Lavandar's site and plugins
+# Lavender's site and plugins
 
-The site of Lavandar, the self-hosted mail app, and the place servers get Lavandar's own plugins from:
-**https://mint-audio.github.io/lavandar-plugins/**
+The site of Lavender, the self-hosted mail app, and the place servers get Lavender's own plugins from:
+**https://mint-audio.github.io/lavender-plugins/**
 
-That address is a signed plugin source. In Lavandar, as an administrator, open **Settings → Plugins**,
+That address is a signed plugin source. In Lavender, as an administrator, open **Settings → Plugins**,
 paste it under **Add a source**, and install what you like. Or on the server:
 
 ```sh
-lavandar plugin add-source https://mint-audio.github.io/lavandar-plugins/
-lavandar plugin install lavandar-spam
+lavender plugin add-source https://mint-audio.github.io/lavender-plugins/
+lavender plugin install lavender-spam
 ```
 
-Lavandar shows the source's key when you add it; the marketplace page prints the fingerprint it should have.
+Lavender shows the source's key when you add it; the marketplace page prints the fingerprint it should have.
 
 ## Change the site
 
 It needs only Node.js 22:
 
 ```sh
-node build.mjs SIGNED          # SIGNED: a signed source folder (lavandar-source.json, .sig, packages)
+node build.mjs SIGNED          # SIGNED: a signed source folder (lavender-source.json, .sig, packages)
 node --test tools/build.test.mjs
 node tools/contrast.mjs        # WCAG AA for every colour pair the site draws (the build runs it too)
 ```
@@ -42,15 +42,15 @@ so `dist/` works at any address; `404.html` gets a `<base>` from `SITE_URL`.
 | `shots/` | screenshots of the real app with the demo mail, light and dark |
 | `brand/`, `fonts/`, `colors.mjs`, `icons.mjs`, `lib/setup-flow.json` | copied from the app by `tools/vendor.mjs` |
 
-Environment: `SITE_URL` (default `https://mint-audio.github.io/lavandar-plugins/`), `LAVANDAR_REPO`
+Environment: `SITE_URL` (default `https://mint-audio.github.io/lavender-plugins/`), `LAVENDER_REPO`
 (a public code address for links from the docs; none by default), `SITE_OUT` (default `dist`).
 
 ### From the app
 
 ```sh
-LAVANDAR_SRC=~/lavandar node tools/vendor.mjs   # colours, icons, setup steps, docs, brand art, font
-LAVANDAR_SRC=~/lavandar node shots.mjs          # retake shots/ from the app in demo mode
-LAVANDAR_SRC=~/lavandar node --test tools/build.test.mjs   # also checks colors.mjs/icons.mjs are current
+LAVENDER_SRC=~/lavender node tools/vendor.mjs   # colours, icons, setup steps, docs, brand art, font
+LAVENDER_SRC=~/lavender node shots.mjs          # retake shots/ from the app in demo mode
+LAVENDER_SRC=~/lavender node --test tools/build.test.mjs   # also checks colors.mjs/icons.mjs are current
 ```
 
 ### Looking at it
@@ -59,7 +59,7 @@ LAVANDAR_SRC=~/lavandar node --test tools/build.test.mjs   # also checks colors.
 node tools/look.mjs dist OUT [--only index,plugins] [--light|--dark] [--widths 1440,1024,390] [--slices]
 ```
 
-serves `dist/` under `/lavandar-plugins/` like GitHub Pages and photographs every page at 1440, 1024
+serves `dist/` under `/lavender-plugins/` like GitHub Pages and photographs every page at 1440, 1024
 and 390 px, light and dark. It reports sideways scrolling, missing files, script errors and anything that
 did not reveal on scroll. It needs `playwright-core` (`PLAYWRIGHT=…/index.mjs`) and Chromium (`CHROME=…`).
 

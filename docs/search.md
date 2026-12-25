@@ -49,7 +49,7 @@ Without an `in:` operator, Spam and Trash are left out. Add `in:anywhere` to inc
 
 A few things are forgiving on purpose:
 
-- An operator Lavandar does not know (`foo:bar`) is searched as the plain text `foo:bar`.
+- An operator Lavender does not know (`foo:bar`) is searched as the plain text `foo:bar`.
 - A search never fails: if something does not make sense (an unclosed quote, a bad date), the rest
   is searched as text.
 - `OR` binds tighter than the AND between terms: `from:maya OR from:jun invoice` means
@@ -72,10 +72,10 @@ example `from:@garden-club.example` → label **Garden club**. Rules run on ever
 the order you put them, before the message is sorted into a bundle; **Run now** applies one to the mail you already have.
 
 The quickest way to make one: open a conversation, choose **⋯ → Filter messages like this…**, and
-Lavandar starts a rule with the sender filled in.
+Lavender starts a rule with the sender filled in.
 
 ## For developers
 
-The parser is `lavandar_mail::search::parse(input, now, tz_offset_minutes)` and returns a
+The parser is `lavender_mail::search::parse(input, now, tz_offset_minutes)` and returns a
 `SearchQuery` (`packages/client/src/types.ts`). The API is `GET /api/search?q=` and
 `GET /api/search/suggest?q=`; the normative grammar is [CONTRACTS.md §4](../CONTRACTS.md#4-search-grammar).

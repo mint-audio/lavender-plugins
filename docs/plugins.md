@@ -1,21 +1,21 @@
 # Plugins
 
-Plugins add things to Lavandar: live parcel tracking, reply templates, a sign-in for your mail
-provider, a page of their own. Lavandar comes with none and never suggests third-party
+Plugins add things to Lavender: live parcel tracking, reply templates, a sign-in for your mail
+provider, a page of their own. Lavender comes with none and never suggests third-party
 addresses — an admin chooses every one. Writing one? See [writing-plugins.md](writing-plugins.md).
 
 ## What a plugin can and can't see
 
-Before you install, Lavandar shows what the plugin receives, in plain sentences
+Before you install, Lavender shows what the plugin receives, in plain sentences
 ("Reads incoming messages matching “from:@shop.example”", "Knows your email address"…).
 
 - It sees only the messages it is asked about, and only what its manifest asked for
   (plain text; the HTML only if it said so).
 - It **never** sees passwords, sign-in tokens, other people's mail, or your session.
-- Its pages run sealed: they can't reach the network or Lavandar's API, only ask the app for
+- Its pages run sealed: they can't reach the network or Lavender's API, only ask the app for
   what the page declared (for example "list conversations").
 - It can't send mail. At most it prepares a draft that you look at and send.
-- When a plugin is out of order, Lavandar says so; it never shows "no mail" instead.
+- When a plugin is out of order, Lavender says so; it never shows "no mail" instead.
 
 ## Adding plugins (admins)
 
@@ -23,12 +23,12 @@ Before you install, Lavandar shows what the plugin receives, in plain sentences
 Settings → Plugins → *Add by address*, or `POST /api/plugins/install {"manifestUrl": …}`.
 They must be `https://` (plain `http://` only on this computer or your local network).
 
-**Program plugins** run on your server, next to Lavandar, and come from a signed **source**:
+**Program plugins** run on your server, next to Lavender, and come from a signed **source**:
 
 ```sh
-lavandar plugin add-source https://plugins.example/lavandar/   # shows the signing key's fingerprint
-lavandar plugin install package-tracker
-lavandar plugin list
+lavender plugin add-source https://plugins.example/lavender/   # shows the signing key's fingerprint
+lavender plugin install package-tracker
+lavender plugin list
 ```
 
 or Settings → Plugins → *Sources*. The key is pinned when you add the source: an update signed
@@ -41,7 +41,7 @@ and add it again. Every package is checked against the signed list before it is 
   stored encrypted and shown as `••••`).
 - Everyone can switch a plugin off just for themselves and set its personal options in
   Settings → Plugins.
-- `LAVANDAR_PLUGINS=off` (or `[plugins] enabled = false`) turns all plugins off.
+- `LAVENDER_PLUGINS=off` (or `[plugins] enabled = false`) turns all plugins off.
 
 ## Where plugins show up
 

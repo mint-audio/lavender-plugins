@@ -1,4 +1,4 @@
-/* Lavandar's site. The colour variables (the apps' THEMES.web tokens for light and dark, IRIS,
+/* Lavender's site. The colour variables (the apps' THEMES.web tokens for light and dark, IRIS,
    the tints and the hero) are written above this by build.mjs from site/colors.mjs, so the site and
    the apps can't drift apart. Springs and shadows mirror apps/web/src/browser/globals.css. */
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}

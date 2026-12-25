@@ -1,12 +1,12 @@
-# Lavandar documentation
+# Lavender documentation
 
-## Using Lavandar
+## Using Lavender
 
 | Document | |
 | --- | --- |
 | [`install.md`](install.md) | From nothing to your first conversation |
 | [`setup.md`](setup.md) | Setting up in the browser: the setup code, your account, access, accounts |
-| [`cloudflare.md`](cloudflare.md) | Reach Lavandar from anywhere with a free Cloudflare Tunnel |
+| [`cloudflare.md`](cloudflare.md) | Reach Lavender from anywhere with a free Cloudflare Tunnel |
 | [`accounts.md`](accounts.md) | Adding Gmail, Outlook, iCloud, Fastmail, Yahoo and any IMAP account; app passwords |
 | [`user-guide.md`](user-guide.md) | The inbox, bundles, highlights, snooze, pin, done, compose, on every device |
 | [`search.md`](search.md) | Search operators (`from:`, `has:attachment`, `before:` …) and rules |
@@ -18,10 +18,10 @@
 | Document | |
 | --- | --- |
 | [`self-hosting.md`](self-hosting.md) | HTTPS, reverse proxies, your own PostgreSQL, backups, updates |
-| [`cli.md`](cli.md) | Every `lavandar` command and the config file |
+| [`cli.md`](cli.md) | Every `lavender` command and the config file |
 | [`security.md`](security.md) | What is stored where, who sees what, how to run it safely |
 
-## Extending Lavandar
+## Extending Lavender
 
 | Document | |
 | --- | --- |

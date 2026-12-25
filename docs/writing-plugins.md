@@ -1,8 +1,8 @@
-# Writing Lavandar plugins
+# Writing Lavender plugins
 
-Plugins add what Lavandar itself doesn't need to know about: live tracking for a carrier, a
+Plugins add what Lavender itself doesn't need to know about: live tracking for a carrier, a
 sign-in for a mail provider, reply templates, a page of your own. A plugin is a small web
-service that answers JSON. Lavandar calls it; it never calls into Lavandar, and it never sees
+service that answers JSON. Lavender calls it; it never calls into Lavender, and it never sees
 passwords, tokens or anything its manifest didn't ask for.
 
 The contract is [CONTRACTS.md §6](../CONTRACTS.md#6-plugins). This guide walks through it with
@@ -20,13 +20,13 @@ Both are a single Node 22 file with no dependencies, and run either as a **web p
 
 | | Web plugin | Program plugin |
 | --- | --- | --- |
-| What | `manifest.json` at an `https://` address | a signed `.lavandarplugin` package from a source |
-| Who runs it | you, anywhere | the `lavandar` launcher, on `127.0.0.1:<port>` next to the server |
-| Requests go to | `<folder of manifest>/<path>` | `http://127.0.0.1:<port>/v1/<path>` with `Authorization: Bearer <token>` and `x-lavandar-plugin-protocol: 1` |
+| What | `manifest.json` at an `https://` address | a signed `.lavenderplugin` package from a source |
+| Who runs it | you, anywhere | the `lavender` launcher, on `127.0.0.1:<port>` next to the server |
+| Requests go to | `<folder of manifest>/<path>` | `http://127.0.0.1:<port>/v1/<path>` with `Authorization: Bearer <token>` and `x-lavender-plugin-protocol: 1` |
 | Trust | the admin typed the address | ed25519-signed source, key pinned on first add |
 | Id | reverse-DNS: `org.example.parcels` | `[a-z0-9-]+`: `parcels` |
 
-Plain `http://` web plugins are only accepted on this computer or the local network; Lavandar
+Plain `http://` web plugins are only accepted on this computer or the local network; Lavender
 never follows redirects and caps every answer at 2 MB.
 
 ## The manifest
@@ -37,7 +37,7 @@ never follows redirects and caps every answer at 2 MB.
   "version": "1.0.0",
   "name": "Package Tracker",
   "description": "Finds tracking numbers in your mail and shows where each parcel is.",
-  "maker": "Lavandar examples",
+  "maker": "Lavender examples",
   "logo": "icon.svg",
   "colors": ["#8e94f2", "#dab6fc"],
   "resources": ["classify", "card", "page"],
@@ -62,7 +62,7 @@ never follows redirects and caps every answer at 2 MB.
 - Every resource needs its definition (`classify`, `cards`, `actions`, `compose`, `pages`,
   `provider`) and the other way round. Up to 4 actions, 6 pages (2 in the navigation).
 - **Icons** are names from the shared list (`packages/client/src/icons.ts`: `package`, `heart`,
-  `reply`, `sweep`, …). Lavandar draws them in its own style on every device; an unknown name
+  `reply`, `sweep`, …). Lavender draws them in its own style on every device; an unknown name
   becomes `plugin`.
 - **Colours** are hexes from the palette (DESIGN.md); anything else is dropped.
 - **`receives`** is what the admin is shown before installing:
@@ -79,7 +79,7 @@ never follows redirects and caps every answer at 2 MB.
 Check a manifest any time:
 
 ```sh
-cargo run -p lavandar-plugin --bin lavandar-sign-plugin -- validate examples/plugins/package-tracker/plugin.json
+cargo run -p lavender-plugin --bin lavender-sign-plugin -- validate examples/plugins/package-tracker/plugin.json
 ```
 
 It prints the "what it can see" sentences the admin will read.
@@ -107,15 +107,15 @@ says nothing about them) and `server` (the admin's settings).
 How to answer:
 
 - **200** with JSON — the answer.
-- **404** — "nothing for this" (no tracking number here, not one of my carriers). Lavandar
+- **404** — "nothing for this" (no tracking number here, not one of my carriers). Lavender
   carries on: for cards it draws its own built-in card.
 - **422** `{"error": "A sentence for people.", "why": "missing|denied|expired|rate_limited|unavailable"}` —
   an expected failure; the sentence is shown to the person.
 - Anything else, a timeout, or JSON that doesn't fit, means the plugin is **out of order**:
-  Lavandar marks it `failing`, leaves it alone for a minute, and shows the failure. It never
+  Lavender marks it `failing`, leaves it alone for a minute, and shows the failure. It never
   pretends there was nothing.
 
-Lavandar checks what you answer before using it:
+Lavender checks what you answer before using it:
 
 - `classify` may only set what `classify.sets` lists; highlight `source` becomes
   `plugin:<id>`; at most 5 highlights and 10 labels. `classify.query` (the search grammar,
@@ -132,7 +132,7 @@ Lavandar checks what you answer before using it:
 
 A program plugin with the `spam` resource scores incoming mail; `spam-feedback` lets it learn;
 `presend` lets it advise on outgoing mail. All three need `"receives": ["message"]` (add
-`"html"` to see the HTML). Lavandar does the parts that must be exact itself and hands you the
+`"html"` to see the HTML). Lavender does the parts that must be exact itself and hands you the
 results in `message.auth`: DKIM, SPF, DMARC and ARC, and which provider results it trusts. It
 also tells you what the person knows about the sender (`message.contacts`), the links, the
 attachment names (and names inside zips, and whether Office files carry macros) and the
@@ -142,33 +142,33 @@ headers that matter (no trace headers).
   `text` is shown to the person — write it in plain words ("Says it's from PayPal but was sent
   from paypal-security.example"). `suspicious` shows a warning banner; `spam` moves the message
   to Spam, on the server too.
-- Whatever you answer, Lavandar never moves mail from a known contact or a trusted sender to
+- Whatever you answer, Lavender never moves mail from a known contact or a trusted sender to
   Spam unless the sender's domain says the mail is forged (DMARC fail with quarantine/reject).
 - `spam/feedback` events come from Report spam, Not spam, the provider's Junk folder and
-  replies. Keep what you learn in `LAVANDAR_PLUGIN_DATA`, per `who.id`.
+  replies. Keep what you learn in `LAVENDER_PLUGIN_DATA`, per `who.id`.
 - `spam/selfcheck` is what the admin's "Check the spam filter" runs: evaluate yourself and say
   whether anything drifted.
 - `presend` warnings (`{code, message, fix?}`) are advice; they never stop a send.
-- Only one spam plugin is used (the first enabled one, by id). Without one, Lavandar trusts the
+- Only one spam plugin is used (the first enabled one, by id). Without one, Lavender trusts the
   provider's Junk folder. Full shapes: CONTRACTS.md §6.4.2.
 
 ## Pages
 
-A page is a little web app in a sealed iframe, served by Lavandar at
+A page is a little web app in a sealed iframe, served by Lavender at
 `/plugin-frame/<pluginId>/<pageId>/`, from your manifest's folder (web) or from
 `GET /v1/page/<pageId>/<file>` (program; files relative to the folder of `path`). It runs with
 `sandbox allow-scripts allow-forms allow-popups` and `connect-src 'none'`: it can't read
 cookies, call `/api` or reach the network. It talks to the app with `postMessage`:
 
 ```js
-parent.postMessage({ lavandar: 1, type: "ready" }, "*");
+parent.postMessage({ lavender: 1, type: "ready" }, "*");
 window.addEventListener("message", (e) => {
-  if (e.data?.lavandar !== 1) return;
+  if (e.data?.lavender !== 1) return;
   if (e.data.type === "init") { /* e.data.theme, palette, locale, params */ }
   if (e.data.type === "response") { /* e.data.id, status, body */ }
 });
-// ask Lavandar for data your `may` allows:
-parent.postMessage({ lavandar: 1, type: "request", id: "1", method: "GET", path: "/search?q=has%3Apackage" }, "*");
+// ask Lavender for data your `may` allows:
+parent.postMessage({ lavender: 1, type: "request", id: "1", method: "GET", path: "/search?q=has%3Apackage" }, "*");
 // and: resize {height}, toast {text}, open_thread {threadId}, compose {draft}, open_url {url}
 ```
 
@@ -189,8 +189,8 @@ node examples/plugins/package-tracker/bin/package-tracker web --port 8490
 #   → Settings → Plugins → Add by address: http://127.0.0.1:8490/manifest.json
 
 # as a program, the way the launcher starts it
-LAVANDAR_PLUGIN_PORT=8480 LAVANDAR_PLUGIN_TOKEN=dev node examples/plugins/quick-replies/bin/quick-replies serve
-curl -s -H 'authorization: Bearer dev' -H 'x-lavandar-plugin-protocol: 1' http://127.0.0.1:8480/v1/about
+LAVENDER_PLUGIN_PORT=8480 LAVENDER_PLUGIN_TOKEN=dev node examples/plugins/quick-replies/bin/quick-replies serve
+curl -s -H 'authorization: Bearer dev' -H 'x-lavender-plugin-protocol: 1' http://127.0.0.1:8480/v1/about
 ```
 
 ## Program plugins: packages, sources and signing
@@ -201,17 +201,17 @@ with `#!` works), and optionally `icon.*` and `pages/`. The launcher starts it a
 
 | Variable | |
 | --- | --- |
-| `LAVANDAR_PLUGIN_PORT` | listen on `127.0.0.1:<port>` |
-| `LAVANDAR_PLUGIN_TOKEN` | new each start; refuse requests without `Bearer <token>` (401) |
-| `LAVANDAR_PLUGIN_DATA` | a folder to keep things in (backed up) |
-| `LAVANDAR_PLUGIN_CACHE` | a folder that may be deleted |
+| `LAVENDER_PLUGIN_PORT` | listen on `127.0.0.1:<port>` |
+| `LAVENDER_PLUGIN_TOKEN` | new each start; refuse requests without `Bearer <token>` (401) |
+| `LAVENDER_PLUGIN_DATA` | a folder to keep things in (backed up) |
+| `LAVENDER_PLUGIN_CACHE` | a folder that may be deleted |
 
 To hand it out, put it in a **source**: a folder on any https server (or a local folder) with a
 signed listing. The tool does everything:
 
 ```sh
-alias sign-plugin='cargo run -q -p lavandar-plugin --bin lavandar-sign-plugin --'
-sign-plugin keygen --out ~/.config/lavandar/plugin-source.key   # once; keep it secret, never commit it
+alias sign-plugin='cargo run -q -p lavender-plugin --bin lavender-sign-plugin --'
+sign-plugin keygen --out ~/.config/lavender/plugin-source.key   # once; keep it secret, never commit it
 sign-plugin source ./my-source --plugin examples/plugins/package-tracker --plugin examples/plugins/quick-replies --name "My plugins"
 sign-plugin check-source ./my-source
 ```
@@ -219,13 +219,13 @@ sign-plugin check-source ./my-source
 (`scripts/sign-plugin` does the same.) This writes:
 
 ```
-my-source/lavandar-source.json        the listing (snake_case keys, CONTRACTS.md §6.3)
-my-source/lavandar-source.json.sig    base64 ed25519 over the exact bytes of the listing
-my-source/package-tracker/package-tracker-1.0.0-linux-x86_64.lavandarplugin
+my-source/lavender-source.json        the listing (snake_case keys, CONTRACTS.md §6.3)
+my-source/lavender-source.json.sig    base64 ed25519 over the exact bytes of the listing
+my-source/package-tracker/package-tracker-1.0.0-linux-x86_64.lavenderplugin
 my-source/package-tracker/icon.svg
 ```
 
-- A `.lavandarplugin` is a zip with exactly `plugin.json`, `bin/<program>` and optionally
+- A `.lavenderplugin` is a zip with exactly `plugin.json`, `bin/<program>` and optionally
   `icon.*` and `pages/**` (tests and sources are left out). Packing is deterministic.
 - Each rebuild raises `serial` and keeps the newest three versions of every plugin.
 - Script plugins are listed for every Linux and macOS platform; compiled ones for the machine
@@ -233,17 +233,17 @@ my-source/package-tracker/icon.svg
 - The key file is PKCS#8 PEM, the format `openssl genpkey -algorithm ed25519` writes, so OpenSSL
   can sign too (see CONTRACTS.md §6.3).
 
-An admin adds the source (`lavandar plugin add-source URL` or Settings → Plugins). Lavandar shows
+An admin adds the source (`lavender plugin add-source URL` or Settings → Plugins). Lavender shows
 the key's fingerprint and **pins** it: a listing signed with any other key is refused until the
 source is removed and added again, and a listing with a lower serial is ignored. Before
 anything is unpacked, each package's size and sha256 must match the signed listing.
 
 ## Writing one in Rust
 
-`lavandar_plugin::server` is a small kit: implement `server::Plugin` (every method defaults to
+`lavender_plugin::server` is a small kit: implement `server::Plugin` (every method defaults to
 "nothing for this") and call `server::serve(plugin).await` from `main` — it reads the port and
 token, checks both headers and answers under `/v1/`. `server::web_router` serves the same plugin
-as a web plugin. `lavandar_plugin::fake` (feature `fake`) is a complete example used by the tests.
+as a web plugin. `lavender_plugin::fake` (feature `fake`) is a complete example used by the tests.
 
 ## Rules of the road
 

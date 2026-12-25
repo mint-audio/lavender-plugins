@@ -1,19 +1,19 @@
 # Setting up in your browser
 
-After `lavandar install` everything happens in the browser: the setup code, your account, how people
-reach Lavandar, your mail accounts and how it looks. It takes about five minutes. Every choice can be
-changed later in **Settings**, and every step also has a `lavandar` command (see [the lavandar command](cli.md)) for
+After `lavender install` everything happens in the browser: the setup code, your account, how people
+reach Lavender, your mail accounts and how it looks. It takes about five minutes. Every choice can be
+changed later in **Settings**, and every step also has a `lavender` command (see [the lavender command](cli.md)) for
 people who prefer a terminal.
 
 > [!NOTE]
 > The browser never runs programs on your server. When a step needs something done on the computer
-> (starting a tunnel, restarting Lavandar), the web asks the `lavandar` launcher, which does it and
-> reports back. If Lavandar was started without the launcher (for example with `cargo run`), those
+> (starting a tunnel, restarting Lavender), the web asks the `lavender` launcher, which does it and
+> reports back. If Lavender was started without the launcher (for example with `cargo run`), those
 > steps say so and show the command to run instead.
 
 ## The link and the setup code
 
-`lavandar install` ends with a link like this:
+`lavender install` ends with a link like this:
 
 ```
 http://127.0.0.1:8470/setup?code=XXXX-XXXX-XXXX
@@ -23,13 +23,13 @@ The **setup code** is there so that nobody else can make themselves the administ
 server, even when its address is already public. It is 12 letters and digits, works once, and runs out
 after 7 days or as soon as the first account exists.
 
-- **Lost it?** Run `lavandar setup-code` on the server. `lavandar setup-code --new` makes a new one
+- **Lost it?** Run `lavender setup-code` on the server. `lavender setup-code --new` makes a new one
   (the old one stops working).
 - **The server has no screen?** When you installed over SSH, the installer printed a line like
   `ssh -L 8470:127.0.0.1:8470 you@server`. Run it on your own computer, then open the link there.
 - **Typing it by hand?** Case, spaces and dashes don't matter, and `O`/`0` and `I`/`1` are the same.
-- **Too many wrong tries?** After 5 wrong codes from one device Lavandar waits 15 minutes. Wait, or
-  run `lavandar setup-code --new`.
+- **Too many wrong tries?** After 5 wrong codes from one device Lavender waits 15 minutes. Wait, or
+  run `lavender setup-code --new`.
 
 The code is taken out of the address bar as soon as the page opens, so it doesn't stay in your history.
 
@@ -48,7 +48,7 @@ The code is taken out of the address bar as soon as the page opens, so it doesn'
 If you close the browser halfway, signing in again brings you back to the step you were on, on any
 device. People you add later only see *Add your mail*, *Make it yours* and *You're all set*.
 
-## Where you open Lavandar
+## Where you open Lavender
 
 | Choice | Address | Good for |
 | --- | --- | --- |
@@ -65,43 +65,43 @@ mail.example.com {
 }
 ```
 
-and then checks that the address really reaches *this* server (every Lavandar has its own id, so a
+and then checks that the address really reaches *this* server (every Lavender has its own id, so a
 proxy pointing at another server is caught). [self-hosting.md](self-hosting.md) has nginx and other setups.
 
-Changing where Lavandar listens restarts it. The page says "Restarting Lavandar…" for a few seconds and
+Changing where Lavender listens restarts it. The page says "Restarting Lavender…" for a few seconds and
 carries on by itself. When the address changes, sign in again at the new address: browsers keep
 sign-ins per address.
 
 ## Add your mail
 
-Pick your provider. Lavandar fills in the servers and tells you what kind of password it needs:
+Pick your provider. Lavender fills in the servers and tells you what kind of password it needs:
 
 - **Gmail**: turn on 2-Step Verification, then make an app password at
   `myaccount.google.com/apppasswords` and paste it.
 - **iCloud**: make an app-specific password at `account.apple.com`.
 - **Outlook.com**: Microsoft no longer accepts passwords; install the Microsoft sign-in plugin.
 - **Proton**: run Proton Mail Bridge and use the address and password it shows.
-- **Anything else**: Lavandar looks the servers up; *Other settings* lets you type IMAP and SMTP by hand.
+- **Anything else**: Lavender looks the servers up; *Other settings* lets you type IMAP and SMTP by hand.
 
 *Add* checks the IMAP and SMTP sign-ins step by step and shows which one failed and why.
 [accounts.md](accounts.md) has every provider in detail.
 
 ## Later
 
-- **Settings → Server → Access** changes how Lavandar is reached, or removes the tunnel.
-- **Settings → Server** also shows updates and restarts Lavandar.
+- **Settings → Server → Access** changes how Lavender is reached, or removes the tunnel.
+- **Settings → Server** also shows updates and restarts Lavender.
 - **Settings → Accounts** adds and removes mail accounts.
-- On the server, `lavandar status` shows whether setup is finished and how Lavandar is reached.
+- On the server, `lavender status` shows whether setup is finished and how Lavender is reached.
 
 ## When something goes wrong
 
 | You see | Do this |
 | --- | --- |
-| "That code doesn't match." | Check it with `lavandar setup-code` on the server |
-| "This code has expired." | `lavandar setup-code` makes a new one |
-| "Too many tries." | Wait a few minutes, or `lavandar setup-code --new` |
-| "The Lavandar launcher isn't running" | Start Lavandar with `lavandar start`, then try again |
-| The page doesn't open at all | `lavandar status`, then `lavandar doctor`; see [troubleshooting.md](troubleshooting.md) |
+| "That code doesn't match." | Check it with `lavender setup-code` on the server |
+| "This code has expired." | `lavender setup-code` makes a new one |
+| "Too many tries." | Wait a few minutes, or `lavender setup-code --new` |
+| "The Lavender launcher isn't running" | Start Lavender with `lavender start`, then try again |
+| The page doesn't open at all | `lavender status`, then `lavender doctor`; see [troubleshooting.md](troubleshooting.md) |
 
 The phone and Windows apps can't do the first setup: they ask you to open `/setup` in a browser on a
 computer first.

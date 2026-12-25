@@ -3,9 +3,9 @@
 // A plugin without words here still gets a card and a page, with its manifest's description.
 
 export const words = {
-  "lavandar-spam": {
+  "lavender-spam": {
     short: "Spam and phishing kept out, with the reasons in plain words.",
-    text: "Lavandar's own spam and phishing filter runs on your server, so your mail is never sent anywhere to be judged. It checks who really sent each message, explains every decision in plain words, learns from Report spam and Not spam, and never sends your contacts' mail to Spam. It comes as one small signed program from Lavandar: install it, and it works from the first message.",
+    text: "Lavender's own spam and phishing filter runs on your server, so your mail is never sent anywhere to be judged. It checks who really sent each message, explains every decision in plain words, learns from Report spam and Not spam, and never sends your contacts' mail to Spam. It comes as one small signed program from Lavender: install it, and it works from the first message.",
     gets: [
       ["Reasons you can read", "A banner says why a message looks like spam or phishing: a sender that isn't who it says, a link that goes somewhere else, an urgent request to sign in."],
       ["Phishing, caught", "Lookalike addresses, a name that pretends to be your bank, links that say one place and go to another, sign-in pages off-site, \"our bank details changed\" and risky attachments."],
@@ -36,7 +36,7 @@ export const words = {
 };
 
 const fallback = manifest => ({
-  short: manifest.description || `A plugin for Lavandar by ${manifest.maker || "its maker"}.`,
+  short: manifest.description || `A plugin for Lavender by ${manifest.maker || "its maker"}.`,
   text: manifest.description || "",
   gets: [],
 });
@@ -54,7 +54,7 @@ const says = {
   "resource:action": "Adds entries to the ⋯ menu of a conversation.",
   "resource:card": "Draws highlight cards, such as live tracking, from what it is sent.",
   "resource:compose": "Offers tools while you write. It sees your draft only when you use one of them.",
-  "resource:page": "Has pages of its own. They run sealed off from the rest of Lavandar and from your cookies.",
+  "resource:page": "Has pages of its own. They run sealed off from the rest of Lavender and from your cookies.",
   "may:threads:read": "May list and read your conversations.",
   "may:threads:act": "May mark conversations done, snooze, pin or label them.",
   "may:contacts:read": "May look up your contacts.",
@@ -66,7 +66,7 @@ const says = {
   "resource:events": "Is told when things happen in your mail, like Done, a sweep or Inbox Zero: counts and kinds, not the mail itself.",
   "resource:schedule": "Runs small jobs at set times.",
   "resource:widget": "Adds a small panel to the sidebar, above the inbox or at Inbox Zero.",
-  "resource:panel": "Adds a section to Settings, drawn by Lavandar itself.",
+  "resource:panel": "Adds a section to Settings, drawn by Lavender itself.",
   "resource:command": "Adds commands to the command palette, and keys for them.",
   "resource:scene": "Brings Inbox Zero scenes. They are pictures only, with no code.",
   "resource:theme": "Brings colour themes. They are colours only, with no code.",
@@ -80,8 +80,8 @@ const says = {
   "may:mail:self": "Can put messages in your own inbox.",
   "may:domains:read": "Can see your domains' health.",
   "may:aliases": "Can make addresses for you on your domains, and retire them.",
-  "kind:program": "Runs as a program on your server, with the same rights as Lavandar. It comes signed.",
-  "kind:web": "Lives at a web address. Lavandar talks to it over HTTPS only, and only to send what is listed here.",
+  "kind:program": "Runs as a program on your server, with the same rights as Lavender. It comes signed.",
+  "kind:web": "Lives at a web address. Lavender talks to it over HTTPS only, and only to send what is listed here.",
 };
 const quiet = new Set(["receives:none"]);
 

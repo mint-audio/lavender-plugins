@@ -1,6 +1,6 @@
-# Using Lavandar
+# Using Lavender
 
-Lavandar puts all your email accounts in one calm inbox: Gmail, Outlook, iCloud, Fastmail, and any other IMAP account. It works the same in the browser, on your phone and on Windows. This guide covers the ideas first, then each device.
+Lavender puts all your email accounts in one calm inbox: Gmail, Outlook, iCloud, Fastmail, and any other IMAP account. It works the same in the browser, on your phone and on Windows. This guide covers the ideas first, then each device.
 
 ## The inbox is a to-do list
 
@@ -17,12 +17,12 @@ When the inbox is empty you'll see Inbox Zero, and it's worth a small celebratio
 
 Mail from people shows on its own. Mail sent by machines is gathered into **bundles**: Updates, Promotions, Social, Finance, Travel, Purchases, Forums and Low priority. Open a bundle, skim it, and **sweep** it (`Shift+S`) to mark everything in it Done except what you pinned.
 
-- If something landed in the wrong bundle, use **Move to bundle** in the ⋯ menu. Choose "always for this sender" and Lavandar remembers.
+- If something landed in the wrong bundle, use **Move to bundle** in the ⋯ menu. Choose "always for this sender" and Lavender remembers.
 - In **Settings → Bundles** you can turn a bundle off or have it arrive once a day or once a week instead of as mail comes in.
 
 ## Highlights
 
-Lavandar finds the important part of some mail and shows it as a card:
+Lavender finds the important part of some mail and shows it as a card:
 
 - a parcel and where it is
 - a flight or train and its times
@@ -39,7 +39,7 @@ In the list, the first highlight shows as a small chip, so you often don't need 
 
 - Gmail, Outlook, iCloud and Yahoo may need an *app password*; see [accounts.md](accounts.md).
 - Each account gets a colour, which shows next to its mail.
-- When you reply, Lavandar sends from the address the mail came to.
+- When you reply, Lavender sends from the address the mail came to.
 
 **Sent**, **Drafts**, **Scheduled**, **Done**, **Spam** and **Trash** cover all accounts together. Every folder and label from your providers is in the side menu. Archiving, deleting, read and starred are copied back to your provider, so other mail apps stay in step.
 
@@ -85,7 +85,7 @@ Turn them off in Settings if you don't want them. The full list is in [shortcuts
 
 ## On your phone
 
-On the phone Lavandar is brighter and swipeable:
+On the phone Lavender is brighter and swipeable:
 
 - Swipe right for Done and left for Snooze. You can change both in Settings → Swipes.
 - Notifications only come for mail from people, never for bundles or muted conversations.
@@ -93,15 +93,15 @@ On the phone Lavandar is brighter and swipeable:
 
 ## On Windows
 
-Get the installer from your Lavandar server: in the browser, go to **Settings → Apps**. The first time, Windows may say it doesn't know the publisher; choose **More info → Run anyway**. Lavandar installs for you alone and doesn't need an administrator.
+Get the installer from your Lavender server: in the browser, go to **Settings → Apps**. The first time, Windows may say it doesn't know the publisher; choose **More info → Run anyway**. Lavender installs for you alone and doesn't need an administrator.
 
 - **Three panes.** In a wide window you see your labels, the list and the open conversation side by side. A narrow window switches to the phone layout.
-- **The tray.** The Lavandar icon next to the clock gets a dot when there's unread mail, and the taskbar button shows how many (up to 9+). Closing the window keeps Lavandar running there, so mail keeps arriving. Right-click it to write a new message, check for mail, turn notifications on or off, or quit. To quit when you close the window, turn off **Keep running in the tray** in Settings.
-- **Notifications.** New mail from people shows as a Windows notification, and clicking it opens the conversation. You won't get any while you're looking at Lavandar. Lots of mail at once becomes a single notification. Turn them off in the tray menu, in Settings, or with Windows' own Focus settings.
-- **Email links.** To make `mailto:` links on web pages and in other programs open a new Lavandar message, go to **Settings → Windows → Make Lavandar my email app**. Windows then opens *Default apps*; pick **Lavandar** for **MAILTO**. Email links inside your mail always open in Lavandar.
-- **New message from the taskbar.** Right-click Lavandar's taskbar button and choose **New message**.
-- **Start with Windows.** You can turn this on in Settings; Lavandar then starts quietly in the tray.
-- **Updates.** Lavandar asks your own server for new versions. It only installs one if it was signed by whoever built your copy, so a server can offer an update but can't fake one.
+- **The tray.** The Lavender icon next to the clock gets a dot when there's unread mail, and the taskbar button shows how many (up to 9+). Closing the window keeps Lavender running there, so mail keeps arriving. Right-click it to write a new message, check for mail, turn notifications on or off, or quit. To quit when you close the window, turn off **Keep running in the tray** in Settings.
+- **Notifications.** New mail from people shows as a Windows notification, and clicking it opens the conversation. You won't get any while you're looking at Lavender. Lots of mail at once becomes a single notification. Turn them off in the tray menu, in Settings, or with Windows' own Focus settings.
+- **Email links.** To make `mailto:` links on web pages and in other programs open a new Lavender message, go to **Settings → Windows → Make Lavender my email app**. Windows then opens *Default apps*; pick **Lavender** for **MAILTO**. Email links inside your mail always open in Lavender.
+- **New message from the taskbar.** Right-click Lavender's taskbar button and choose **New message**.
+- **Start with Windows.** You can turn this on in Settings; Lavender then starts quietly in the tray.
+- **Updates.** Lavender asks your own server for new versions. It only installs one if it was signed by whoever built your copy, so a server can offer an update but can't fake one.
 - **Your sign-in** on this computer is encrypted by Windows for your Windows account. Your mail passwords never leave the server.
 - Zoom with `Ctrl` `+` / `Ctrl` `-` / `Ctrl+0`. Right-click a misspelt word for suggestions.
 

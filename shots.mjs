@@ -1,9 +1,9 @@
-// Retakes the screenshots of the real app that the site shows (shots/*.png), from a Lavandar checkout:
+// Retakes the screenshots of the real app that the site shows (shots/*.png), from a Lavender checkout:
 //
-//   LAVANDAR_SRC=~/lavandar node shots.mjs
+//   LAVENDER_SRC=~/lavender node shots.mjs
 //
 // It builds the web app into a temporary folder, makes a throwaway database with
-// scripts/dev-db.sh, starts lavandard in demo mode (fictional mail only) on a private port, signs in
+// scripts/dev-db.sh, starts lavenderd in demo mode (fictional mail only) on a private port, signs in
 // as the demo user and photographs the inbox, a conversation, search and the snooze menu at
 // desktop width, light and dark. The phone pictures are of the phone app (apps/mobile, exported for
 // the web with `expo export`), served on the next port with /api passed through to the same server,
@@ -12,12 +12,12 @@
 // Run it once the app looks right; `node build.mjs` uses whatever is in shots/ and falls
 // back to the drawn pictures for any picture that is missing.
 //
-// Needs: a built lavandard (`cargo build -p lavandard`, or LAVANDARD=path), the dev PostgreSQL
+// Needs: a built lavenderd (`cargo build -p lavenderd`, or LAVENDERD=path), the dev PostgreSQL
 // (`scripts/dev-db.sh start`), and Playwright with Chromium. Environment:
 //   SHOTS_PORT        port for the demo server (default 18320)
 //   SHOTS_WEB_DIST    use this built web app instead of building one
 //   SHOTS_PHONE_DIST  use this web export of apps/mobile instead of exporting one
-//   LAVANDARD         the lavandard binary (default target/release, then target/debug)
+//   LAVENDERD         the lavenderd binary (default target/release, then target/debug)
 //   PLAYWRIGHT        path to playwright-core (default: found in node_modules)
 //   CHROME            Chromium executable (default: Playwright's own)
 //   SHOTS_KEEP=1      leave the server and database running afterwards (prints how to stop them)
@@ -29,11 +29,11 @@ import { tmpdir, homedir } from "node:os";
 import { extname, join, normalize } from "node:path";
 
 const here = import.meta.dirname, outDir = join(here, "shots");
-const root = process.env.LAVANDAR_SRC;
-if (!root) throw new Error("set LAVANDAR_SRC to a Lavandar checkout (the app is built and run from there)");
+const root = process.env.LAVENDER_SRC;
+if (!root) throw new Error("set LAVENDER_SRC to a Lavender checkout (the app is built and run from there)");
 const port = Number(process.env.SHOTS_PORT ?? 18320), base = `http://127.0.0.1:${port}`;
-const db = `lavandar_shots_${port}`;
-const work = mkdtempSync(join(tmpdir(), "lavandar-shots-"));
+const db = `lavender_shots_${port}`;
+const work = mkdtempSync(join(tmpdir(), "lavender-shots-"));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function findPlaywright() {
@@ -51,9 +51,9 @@ function findChrome() {
   return undefined; // Playwright's default
 }
 function findServer() {
-  if (process.env.LAVANDARD) return process.env.LAVANDARD;
-  for (const kind of ["release", "debug"]) { const exe = join(root, "target", kind, "lavandard"); if (existsSync(exe)) return exe; }
-  throw new Error("No lavandard: run `cargo build -p lavandard` first, or set LAVANDARD");
+  if (process.env.LAVENDERD) return process.env.LAVENDERD;
+  for (const kind of ["release", "debug"]) { const exe = join(root, "target", kind, "lavenderd"); if (existsSync(exe)) return exe; }
+  throw new Error("No lavenderd: run `cargo build -p lavenderd` first, or set LAVENDERD");
 }
 
 // ------------------------------------------------------------------ server
@@ -62,7 +62,7 @@ let web = process.env.SHOTS_WEB_DIST;
 if (!web) {
   web = join(work, "web");
   console.log("building the web app…");
-  execFileSync(process.execPath, [join(root, "apps/web/scripts/build-static.mjs")], { env: { ...process.env, LAVANDAR_STATIC_OUTPUT: web }, stdio: "inherit" });
+  execFileSync(process.execPath, [join(root, "apps/web/scripts/build-static.mjs")], { env: { ...process.env, LAVENDER_STATIC_OUTPUT: web }, stdio: "inherit" });
 }
 let phone = process.env.SHOTS_PHONE_DIST;
 if (!phone) {
@@ -73,10 +73,10 @@ if (!phone) {
 devDb("drop", db);
 const url = devDb("create", db).split("\n").at(-1);
 const server = spawn(findServer(), [], {
-  env: { ...process.env, LAVANDAR_DEMO: "1", LAVANDAR_LISTEN: `127.0.0.1:${port}`, LAVANDAR_DATABASE_URL: url, LAVANDAR_DATA: join(work, "data"), LAVANDAR_WEB_DIST: web, LAVANDAR_PLUGINS: "0", LAVANDAR_LOG: "warn" },
+  env: { ...process.env, LAVENDER_DEMO: "1", LAVENDER_LISTEN: `127.0.0.1:${port}`, LAVENDER_DATABASE_URL: url, LAVENDER_DATA: join(work, "data"), LAVENDER_WEB_DIST: web, LAVENDER_PLUGINS: "0", LAVENDER_LOG: "warn" },
   stdio: ["ignore", "inherit", "inherit"],
 });
-// The phone app's web export on the next port, /api passed to lavandard (one origin, as in
+// The phone app's web export on the next port, /api passed to lavenderd (one origin, as in
 // apps/mobile/scripts/web-preview.mjs); any other path that isn't a file is the app (index.html).
 const phonePort = port + 1, phoneBase = `http://127.0.0.1:${phonePort}`;
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".ttf": "font/ttf", ".svg": "image/svg+xml", ".ico": "image/x-icon" };
@@ -109,11 +109,11 @@ process.on("SIGINT", () => stop().then(() => process.exit(130)));
 
 async function ready() {
   for (let i = 0; i < 240; i++) {
-    if (server.exitCode !== null) throw new Error("lavandard stopped while starting");
+    if (server.exitCode !== null) throw new Error("lavenderd stopped while starting");
     try { const r = await fetch(`${base}/api/status`); if (r.ok) return; } catch {}
     await sleep(500);
   }
-  throw new Error("lavandard did not start");
+  throw new Error("lavenderd did not start");
 }
 
 // ------------------------------------------------------------------ pictures
@@ -133,10 +133,10 @@ try {
   await mkdir(outDir, { recursive: true });
   // Sign in once (sign-ins are rate-limited) and reuse the session for every picture.
   const first = await browser.newContext();
-  const login = await first.request.post(`${base}/api/auth/login`, { data: { email: "demo@lavandar.local", password: "lavandar-demo" } });
+  const login = await first.request.post(`${base}/api/auth/login`, { data: { email: "demo@lavender.local", password: "lavender-demo" } });
   if (!login.ok()) throw new Error(`demo sign-in failed: ${login.status()}`);
   // Same clock as the site's drawings (lib/mock.mjs): 24-hour, en-GB, London.
-  const prefs = await first.request.patch(`${base}/api/settings`, { data: { locale: "en-GB", timezone: "Europe/London" }, headers: { "x-lavandar-csrf": "1" } });
+  const prefs = await first.request.patch(`${base}/api/settings`, { data: { locale: "en-GB", timezone: "Europe/London" }, headers: { "x-lavender-csrf": "1" } });
   if (!prefs.ok()) throw new Error(`could not set the demo user's locale: ${prefs.status()}`);
   // The demo mail is seeded in the background: wait until the counts stop changing.
   let last = "", same = 0;
@@ -172,10 +172,10 @@ try {
   const signIn = await browser.newContext(phoneView);
   const sp = await signIn.newPage();
   await sp.goto(phoneBase + "/", { waitUntil: "load" });
-  await sp.getByLabel("Lavandar server").waitFor({ timeout: 30000 });
-  await sp.getByLabel("Lavandar server").fill(phoneBase);
-  await sp.getByLabel("Email").fill("demo@lavandar.local");
-  await sp.getByLabel("Password").fill("lavandar-demo");
+  await sp.getByLabel("Lavender server").waitFor({ timeout: 30000 });
+  await sp.getByLabel("Lavender server").fill(phoneBase);
+  await sp.getByLabel("Email").fill("demo@lavender.local");
+  await sp.getByLabel("Password").fill("lavender-demo");
   await sp.getByRole("button", { name: "Sign in" }).click();
   await sp.getByText("Pinned", { exact: false }).first().waitFor({ timeout: 30000 });
   const phoneState = await signIn.storageState();

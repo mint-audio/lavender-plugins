@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-Lavandar in the browser and on Windows can be driven entirely from the keyboard. The keys are the
+Lavender in the browser and on Windows can be driven entirely from the keyboard. The keys are the
 ones Gmail uses wherever Gmail has one, so your fingers already know most of them. Press
 <kbd>?</kbd> anywhere to see this list in the app.
 

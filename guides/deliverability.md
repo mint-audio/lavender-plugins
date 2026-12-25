@@ -1,7 +1,7 @@
 # Deliverability: keeping your mail out of spam
 
 Whether your mail reaches someone's inbox depends mostly on one question their server asks: *did
-this domain really send it?* Your domain answers with three DNS records. Lavandar checks them for each
+this domain really send it?* Your domain answers with three DNS records. Lavender checks them for each
 of your addresses and keeps its own outgoing mail clean.
 
 > [!NOTE]
@@ -18,8 +18,8 @@ of your addresses and keeps its own outgoing mail clean.
 
 For an address at a big provider (Gmail, Outlook, iCloud and so on) the provider looks after all
 three, and there is nothing for you to do. For an address on **your own domain**, sent through any
-provider, Lavandar works out which records are missing or wrong and gives you each one exactly:
-its kind, its name and its value, with a sentence on why. **Lavandar never changes your DNS itself.**
+provider, Lavender works out which records are missing or wrong and gives you each one exactly:
+its kind, its name and its value, with a sentence on why. **Lavender never changes your DNS itself.**
 
 A typical DMARC record to start with:
 
@@ -27,14 +27,14 @@ A typical DMARC record to start with:
 _dmarc   TXT   v=DMARC1; p=quarantine; rua=mailto:dmarc@yourdomain.example
 ```
 
-## What Lavandar does for every message you send
+## What Lavender does for every message you send
 
 - It sends only from your account's own address or from aliases you have verified, never from an
   address you haven't proved is yours.
 - It writes clean, standard mail: a Message-ID on your own domain, a plain-text part beside the
   formatted one, and no tracking or mail-program headers.
 - It does not add an unsubscribe header to personal mail.
-- With the [spam filter](../../plugins/lavandar-spam/) installed, it can also look at a message
+- With the [spam filter](../../plugins/lavender-spam/) installed, it can also look at a message
   before you send it the way a receiver's filter would, and tell you what might look suspicious.
   It only gives advice; it never stops you sending.
 

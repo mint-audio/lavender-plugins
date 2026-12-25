@@ -1,8 +1,8 @@
 // Photographs every page of a built site at 1440, 1024 and 390 px, light and dark, for a look-over.
 //
-//   node tools/look.mjs DIST OUT [--only index,plugins] [--light] [--base /lavandar-plugins/]
+//   node tools/look.mjs DIST OUT [--only index,plugins] [--light] [--base /lavender-plugins/]
 //
-// It serves DIST on 127.0.0.1:$LOOK_PORT (default 19210) under BASE (default /lavandar-plugins/, like
+// It serves DIST on 127.0.0.1:$LOOK_PORT (default 19210) under BASE (default /lavender-plugins/, like
 // GitHub Pages), so relative links are tested the way they will be served. Needs playwright-core:
 // PLAYWRIGHT=/path/to/playwright-core/index.mjs, CHROME=/path/to/chrome (both optional).
 import { createServer } from "node:http";
@@ -15,7 +15,7 @@ const [dist, outDir] = process.argv.slice(2);
 if (!dist || !outDir) throw new Error("usage: node tools/look.mjs DIST OUT [--only a,b] [--light]");
 const flag = name => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null; };
 const only = flag("--only")?.split(",");
-const base = flag("--base") ?? "/lavandar-plugins/";
+const base = flag("--base") ?? "/lavender-plugins/";
 const schemes = process.argv.includes("--light") ? ["light"] : process.argv.includes("--dark") ? ["dark"] : ["light", "dark"];
 const widths = (flag("--widths") ?? "1440,1024,390").split(",").map(Number);
 const port = Number(process.env.LOOK_PORT ?? 19210);

@@ -10,9 +10,9 @@ import { deflateRawSync } from "node:zlib";
 
 const build = join(import.meta.dirname, "..", "build.mjs");
 const run = (signed, out) => execFileSync(process.execPath, [build, ...(signed ? [signed] : [])], { env: { ...process.env, SITE_OUT: out }, encoding: "utf8", stdio: "pipe" });
-const out = () => join(mkdtempSync(join(tmpdir(), "lavandar-site-out-")), "dist");
+const out = () => join(mkdtempSync(join(tmpdir(), "lavender-site-out-")), "dist");
 
-// A tiny zip writer (deflate), enough for a .lavandarplugin with plugin.json and bin/.
+// A tiny zip writer (deflate), enough for a .lavenderplugin with plugin.json and bin/.
 function crc32(buf) {
   let c = ~0;
   for (const b of buf) { c ^= b; for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xedb88320 & -(c & 1)); }
@@ -35,18 +35,18 @@ function zip(files) {
 
 const MANIFEST = { id: "parcels", version: "1.2.0", name: "Parcels", description: "Live tracking for package emails.", maker: "Test maker", resources: ["classify", "card"], receives: ["message"], protocol: 1, program: "parcels" };
 function source({ tamper = false, badSig = false, manifest = MANIFEST } = {}) {
-  const dir = mkdtempSync(join(tmpdir(), "lavandar-site-src-"));
+  const dir = mkdtempSync(join(tmpdir(), "lavender-site-src-"));
   const { publicKey, privateKey } = generateKeyPairSync("ed25519");
   const key = publicKey.export({ format: "der", type: "spki" }).subarray(-32).toString("base64");
   const pkg = zip({ "plugin.json": JSON.stringify(manifest), "bin/parcels": "#!/bin/sh\n" });
   mkdirSync(join(dir, "parcels"));
-  const file = "parcels/parcels-1.2.0-linux-x86_64.lavandarplugin";
+  const file = "parcels/parcels-1.2.0-linux-x86_64.lavenderplugin";
   writeFileSync(join(dir, file), tamper ? Buffer.concat([pkg, Buffer.from("!")]) : pkg);
   const listing = { format: 1, name: "Test plugins", description: "", key, serial: 1, plugins: [{ id: "parcels", name: "Parcels", description: "", maker: "Test maker", icon: null, resources: ["classify", "card"], protocol: 1,
     versions: [{ version: "1.2.0", packages: { "linux-x86_64": { file, bytes: pkg.length, sha256: createHash("sha256").update(pkg).digest("hex") } } }] }] };
   const bytes = Buffer.from(JSON.stringify(listing, null, 2));
-  writeFileSync(join(dir, "lavandar-source.json"), bytes);
-  writeFileSync(join(dir, "lavandar-source.json.sig"), sign(null, badSig ? Buffer.concat([bytes, Buffer.from(" ")]) : bytes, privateKey).toString("base64"));
+  writeFileSync(join(dir, "lavender-source.json"), bytes);
+  writeFileSync(join(dir, "lavender-source.json.sig"), sign(null, badSig ? Buffer.concat([bytes, Buffer.from(" ")]) : bytes, privateKey).toString("base64"));
   const h = createHash("sha256").update(key).digest("hex");
   return { dir, key, fingerprint: `lav:${h.slice(0, 4)}-${h.slice(4, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}` };
 }
@@ -57,7 +57,7 @@ test("builds without a signed source", () => {
   const log = run(null, dist);
   assert.match(log, /colour pairs pass WCAG AA/);
   for (const file of ["index.html", "plugins/index.html", "docs/index.html", "docs/search/index.html", "docs/deliverability/index.html", "docs/mail-server/index.html", "404.html", "sitemap.xml", "robots.txt", ".nojekyll", "icons/mark.svg", "fonts/figtree.woff2"]) assert.ok(existsSync(join(dist, file)), file);
-  assert.ok(!existsSync(join(dist, "lavandar-source.json")));
+  assert.ok(!existsSync(join(dist, "lavender-source.json")));
   const home = readFileSync(join(dist, "index.html"), "utf8");
   assert.match(home, /Your own mail,/);
   assert.match(home, /id="setup"/);
@@ -65,12 +65,12 @@ test("builds without a signed source", () => {
   assert.match(readFileSync(join(dist, "plugins/index.html"), "utf8"), /The first plugins are on their way/);
 });
 
-test("every link is relative, so the site works under /lavandar-plugins/ (404.html uses a base)", () => {
+test("every link is relative, so the site works under /lavender-plugins/ (404.html uses a base)", () => {
   const dist = out();
   run(source().dir, dist);
   for (const [file, html] of pagesIn(dist)) {
     const rooted = [...html.matchAll(/(?:href|src|srcset)="(\/[^"]*)"/g)].map(m => m[1]);
-    if (file === "404.html") { assert.match(html, /<base href="\/lavandar-plugins\/">/); continue; }
+    if (file === "404.html") { assert.match(html, /<base href="\/lavender-plugins\/">/); continue; }
     assert.deepEqual(rooted, [], `${file} has links from the root`);
   }
 });
@@ -78,15 +78,15 @@ test("every link is relative, so the site works under /lavandar-plugins/ (404.ht
 test("publishes a correctly signed source at the root, with the plugin's own permissions", () => {
   const { dir, key, fingerprint } = source(), dist = out();
   run(dir, dist);
-  assert.ok(existsSync(join(dist, "lavandar-source.json.sig")));
-  assert.equal(JSON.parse(readFileSync(join(dist, "lavandar-source.json"), "utf8")).key, key);
-  assert.ok(existsSync(join(dist, "parcels/parcels-1.2.0-linux-x86_64.lavandarplugin")));
+  assert.ok(existsSync(join(dist, "lavender-source.json.sig")));
+  assert.equal(JSON.parse(readFileSync(join(dist, "lavender-source.json"), "utf8")).key, key);
+  assert.ok(existsSync(join(dist, "parcels/parcels-1.2.0-linux-x86_64.lavenderplugin")));
   const shop = readFileSync(join(dist, "plugins/index.html"), "utf8");
   assert.ok(shop.includes(fingerprint));
-  assert.ok(shop.includes("https://mint-audio.github.io/lavandar-plugins/"));
+  assert.ok(shop.includes("https://mint-audio.github.io/lavender-plugins/"));
   assert.match(shop, /Reads mail it works on/);
   const one = readFileSync(join(dist, "plugins/parcels/index.html"), "utf8");
-  assert.match(one, /lavandar plugin install parcels/);
+  assert.match(one, /lavender plugin install parcels/);
   assert.match(one, /Linux on Intel and AMD/);
   assert.match(one, /Is sent the sender, subject and plain text/);
   assert.match(one, /Can sort incoming mail into bundles/);
@@ -113,7 +113,7 @@ test("nothing private ends up on the site", () => {
   run(source().dir, dist);
   for (const f of readdirSync(dist, { recursive: true })) {
     const path = join(dist, f);
-    if (statSync(path).isDirectory() || /\.(png|ico|woff2|lavandarplugin)$/.test(f)) continue;
+    if (statSync(path).isDirectory() || /\.(png|ico|woff2|lavenderplugin)$/.test(f)) continue;
     const text = readFileSync(path, "utf8");
     assert.doesNotMatch(text, /PRIVATE KEY|\/home\/[a-z]/, f);
     assert.doesNotMatch(text.replaceAll("XXXX-XXXX-XXXX", ""), /\b(?=[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}\b)(?=\S*\d)[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}\b/, `${f} shows a setup code`);
@@ -132,9 +132,9 @@ test("design: Phosphor icons, reveal motion, reduced motion, tokens from the app
   assert.match(css, /prefers-color-scheme:dark/);
 });
 
-test("colors.mjs and icons.mjs are up to date with the app (with LAVANDAR_SRC)", async t => {
-  const src = process.env.LAVANDAR_SRC;
-  if (!src) return t.skip("set LAVANDAR_SRC to a Lavandar checkout");
+test("colors.mjs and icons.mjs are up to date with the app (with LAVENDER_SRC)", async t => {
+  const src = process.env.LAVENDER_SRC;
+  if (!src) return t.skip("set LAVENDER_SRC to a Lavender checkout");
   const live = await import(join(src, "packages/client/src/colors.ts"));
   const copy = await import(new URL("../colors.mjs", import.meta.url));
   for (const name of ["THEMES", "IRIS", "TINTS", "PALETTE", "WARM", "INK", "BUNDLE_LOOK"]) assert.deepEqual(JSON.parse(JSON.stringify(live[name])), copy[name], `${name}: run tools/vendor.mjs`);
