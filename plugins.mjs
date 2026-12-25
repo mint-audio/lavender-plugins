@@ -15,6 +15,217 @@ export const words = {
       ["Yours to tune", "Pick how strict it is. What it learns is kept per person, on your server, and never leaves it."],
     ],
   },
+  "garden": {
+    short: "A sprig of lavender for every day you reach Inbox Zero.",
+    text: "Every day you clear your inbox, a sprig of lavender grows in your garden. Days in a row lay whole beds, the seasons turn, and a flower book keeps your milestones. A missed day only pauses it: nothing wilts. It's on for new people, and you can name your garden.",
+    gets: [
+      ["A garden in the sidebar", "A small panel shows today's sprig and your streak, and a bigger one waits at Inbox Zero."],
+      ["Milestones worth keeping", "The flower book in Settings collects firsts and long streaks, with a little celebration when one lands."],
+      ["No guilt", "It counts kinds of events, like Done and Inbox Zero, never your mail. Missed days pause it, they don't undo it."],
+    ],
+  },
+  "seasons": {
+    short: "Inbox Zero scenes that follow the time of year.",
+    text: "When you reach Inbox Zero, Lavender shows a scene for the season: a lavender field in spring, summer sun, autumn leaves, first snow, and a few special nights like New Year fireworks and Halloween. It knows which hemisphere you're in. The scenes are pictures only, with no code. It's on for new people.",
+    gets: [
+      ["A scene for every season", "A lavender field, summer sun, autumn leaves, first snow and cocoa by the window."],
+      ["A few special nights", "New Year fireworks, a Halloween moon and a lantern night, on their days."],
+      ["Both hemispheres", "Summer is summer where you are."],
+    ],
+  },
+  "themes": {
+    short: "Five colour themes, light and dark, all easy to read.",
+    text: "Cozy Night, Iris, Sage, Butter and High contrast give Lavender a different look. Every theme passes the contrast check in light and dark, so text stays easy to read. They are colours only, with no code.",
+    gets: [
+      ["Five looks", "Cozy Night, Iris, Sage, Butter and High contrast, each in light and dark."],
+      ["Easy to read", "Every pair of text and background colours passes the contrast check."],
+      ["Pick it in Settings", "Themes sit next to Lavender's own looks."],
+    ],
+  },
+  "sounds": {
+    short: "Little sounds for done, sweep, send and Inbox Zero.",
+    text: "Three sound packs, Soft wood, Wind chimes and Typewriter, play a short sound when you mark something done, sweep, send, reach Inbox Zero or get new mail. Phones get matching haptics. Every sound is original, made for Lavender, and they are sounds only, with no code.",
+    gets: [
+      ["Three packs", "Soft wood, Wind chimes and Typewriter."],
+      ["Haptics to match", "On phones, each sound comes with a small tap you can feel."],
+      ["Yours to pick", "Turn it on and choose the pack you like."],
+    ],
+  },
+  "screener": {
+    short: "First-time senders wait outside until you say yes.",
+    text: "Mail from someone who has never written to you before waits in the Screener instead of your inbox. Say yes and they're in for good; say no and their mail stays out of sight. People in your contacts and domains you trust skip it, and you choose whether newsletters and automatic mail get screened too.",
+    gets: [
+      ["A Screener page", "Everyone waiting, with Yes and No, one at a time or in bulk."],
+      ["A count in the sidebar", "A small panel says how many new people are waiting."],
+      ["Your rules", "Never screen certain domains, and decide whether lists and automatic mail are screened too."],
+    ],
+  },
+  "reply-later": {
+    short: "A stack for mail that needs a proper answer.",
+    text: "Put conversations that need a real reply on a stack, from the ⋯ menu or a key in the command palette. When you have the time, Focus on replies takes you through them one by one.",
+    gets: [
+      ["Reply later, anywhere", "From a conversation's ⋯ menu or the command palette."],
+      ["One focused run", "Focus on replies opens each conversation on the stack in turn."],
+      ["Never forgotten", "A sidebar panel shows how many are waiting."],
+    ],
+  },
+  "follow-up": {
+    short: "A gentle nudge when something you sent got no answer.",
+    text: "Follow-up keeps an eye on the mail you send. When there's still no reply after a few days, it shows you a notice, so you can follow up or let it go. You pick how many days.",
+    gets: [
+      ["A nudge, not a nag", "One notice per message, after the number of days you pick."],
+      ["Answers cancel it", "When they reply, the nudge never comes."],
+    ],
+  },
+  "batch-delivery": {
+    short: "Mail arrives in a few calm batches a day.",
+    text: "Instead of trickling in all day, new mail waits and arrives together at the times you pick, like 9:00, 13:00 and 17:00. Sign-in codes, people you mark as VIPs and replies to your own conversations still come right away.",
+    gets: [
+      ["Your times", "Add, remove or pick a preset of delivery times in Settings."],
+      ["What matters gets through", "Codes, VIPs and replies to your conversations are never held."],
+      ["Nothing is lost", "Held mail is on your server the whole time and lands at the next delivery."],
+    ],
+  },
+  "templates": {
+    short: "Save the replies you write again and again.",
+    text: "Save a reply once and insert it from compose, the command palette, or by typing a ;shortcut. Names and dates fill themselves in, with variables like {first} and {date}. A few starters come with it.",
+    gets: [
+      ["Right in compose", "Insert template sits with the composer's other tools."],
+      [";shortcuts", "Type ;thanks and it turns into your whole thank-you note."],
+      ["Fills itself in", "{first}, {date} and {me} become the right name and day."],
+    ],
+  },
+  "unsubscribe": {
+    short: "Every mailing list that writes to you, and a way out.",
+    text: "See every newsletter and mailing list that wrote to you in the last 90 days, with how often they send and when you last opened one. Unsubscribe and sweep their mail away, one by one or many at once.",
+    gets: [
+      ["Everything in one list", "Senders by how much they send, and when you last opened one of theirs."],
+      ["In bulk", "Pick many and unsubscribe and sweep them all at once."],
+      ["From any message", "Unsubscribe and sweep everything from a sender in the ⋯ menu."],
+    ],
+  },
+  "newsletters": {
+    short: "Your newsletters in a calm feed of their own.",
+    text: "Newsletters gathers what you subscribe to into Reading: a quiet feed with read times, Save for later and one-tap unsubscribe. It looks at a newsletter's HTML only to find an unsubscribe link when the sender doesn't put one in the headers. Nothing leaves your server.",
+    gets: [
+      ["Reading", "A feed of its own, with how long each one takes to read."],
+      ["Save for later", "Keep the good ones, clear the rest."],
+      ["New reads", "A small panel says what's new since you last looked."],
+    ],
+  },
+  "insights": {
+    short: "Who writes to you most, and how quickly you answer.",
+    text: "Insights shows who writes to you most, how much of your mail comes from people rather than machines, how quickly you reply, and which senders you never open, with Unsubscribe and Sweep right there. Everything is counted on your own server.",
+    gets: [
+      ["Your mail in numbers", "Top senders, people versus machines, and your reply times."],
+      ["Senders you never open", "With Unsubscribe and Sweep next to each one."],
+      ["For one sender", "Insights for this sender in a conversation's ⋯ menu."],
+    ],
+  },
+  "attachments": {
+    short: "Every file and picture in your mail, in one gallery.",
+    text: "Attachments gathers every file and picture people sent you into one gallery. Filter by type or by person, and open the conversation a file came in with one tap.",
+    gets: [
+      ["One gallery", "Pictures, documents and everything else."],
+      ["Filters", "By kind of file, or by who sent it."],
+      ["Back to the conversation", "Every file opens the mail it came in."],
+    ],
+  },
+  "calendar": {
+    short: "Answer invitations right from the message.",
+    text: "An invitation becomes a card with Accept, Maybe and Decline. Pick one and Calendar writes a proper calendar reply into a draft for you to send. Agenda lists every upcoming event in your mail, with clashes marked. It reads your address so it can answer as you.",
+    gets: [
+      ["A card for every invitation", "When, where and who, with Accept, Maybe and Decline."],
+      ["Replies you check first", "Your answer goes into a draft; nothing is sent until you send it."],
+      ["Agenda", "Everything coming up from your mail on one page, with clashes marked."],
+    ],
+  },
+  "masked": {
+    short: "A different address for every site you sign up to.",
+    text: "Make an address like quiet-otter-42@yourdomain for each site, right from compose, the ⋯ menu or the command palette. Mail to it comes to you, marked with where it's from, so you can see which one leaked, and retire it in one tap. You need a mailbox on a domain this server hosts.",
+    gets: [
+      ["New address in a tap", "From compose, a conversation's ⋯ menu or the command palette."],
+      ["See who leaked", "Mail to a masked address shows which site it was made for."],
+      ["Retire it", "One tap, and that address stops getting mail."],
+    ],
+  },
+  "time-capsule": {
+    short: "Write a letter to future you.",
+    text: "Write a letter and seal it for a month, a year or a day you pick. It lands in your inbox that morning. On quiet days, it also reminds you what your inbox held a year ago.",
+    gets: [
+      ["Sealed from compose", "Seal for a month, a year or until a day you choose."],
+      ["Arrives on the day", "The letter comes to your own inbox that morning, with a small celebration."],
+      ["A year ago today", "On quiet days, a note in your inbox about what it held a year ago."],
+    ],
+  },
+  "mail-review": {
+    short: "A little card about your week in mail, and a year-end Wrapped.",
+    text: "Every Sunday evening, Mail review shows a small card about your week: how much you cleared, received and sent, and your Inbox Zero days. At the end of the year comes Lavender Wrapped. It only keeps counts, never who or what, and you can erase them any time.",
+    gets: [
+      ["Your week", "A card in the sidebar every Sunday evening."],
+      ["Lavender Wrapped", "Your year in mail, on a page of its own."],
+      ["Counts only", "Never who wrote or what about. Erase it all from the page."],
+    ],
+  },
+  "key-practice": {
+    short: "Learn the shortcuts with a twenty-message race.",
+    text: "A race through twenty pretend messages using the real shortcuts: j and k to move, e for done, b to snooze, p to pin and # to delete. It shows your time and accuracy and keeps your best. It doubles as the shortcuts tutorial.",
+    gets: [
+      ["Pretend mail", "Twenty made-up messages; your real mail is never touched."],
+      ["Beat your best", "Time and accuracy, with your best run kept."],
+    ],
+  },
+  "deliverability": {
+    short: "A health check for every domain this server hosts.",
+    text: "For admins: a health ring for every domain on this server, a test message you can send yourself with SPF, DKIM and DMARC badges, a short digest every Monday, and a heads-up when something breaks.",
+    gets: [
+      ["Domain health", "A ring per domain in the sidebar, green when everything checks out."],
+      ["Test yourself", "Send a message to yourself and see whether SPF, DKIM and DMARC pass."],
+      ["Monday digest", "A short note in your inbox, and a notice the moment something breaks."],
+    ],
+  },
+  "dmarc-reports": {
+    short: "See who sends mail as your domain.",
+    text: "Mail providers send daily DMARC and TLS reports to dmarc@ and tls-reports@ on your domain. This plugin reads them and shows who sends mail as you, what passes and what doesn't, and when it's safe to turn on p=reject.",
+    gets: [
+      ["Who sends as you", "Every service that sent mail with your domain, and whether it passed."],
+      ["Reports labelled", "Report mail gets a label, so it's easy to find and to skip."],
+      ["When to be strict", "It tells you when p=reject is safe to turn on."],
+    ],
+  },
+  "google-signin": {
+    short: "Add Gmail and Google Workspace by signing in with Google.",
+    text: "Sign in with Google to add a Gmail or Google Workspace account. No app passwords: Lavender signs in with OAuth and keeps the tokens encrypted on your server. An admin creates the Google app once, with a step-by-step guide in Settings.",
+    gets: [
+      ["No app passwords", "Sign in the normal Google way."],
+      ["Set up once", "A guide in Settings → Server walks an admin through making the Google app."],
+    ],
+  },
+  "ms-signin": {
+    short: "Add Outlook.com and Microsoft 365 by signing in with Microsoft.",
+    text: "Sign in with Microsoft to add Outlook.com, Hotmail, Live, MSN or Microsoft 365 mail. No app passwords: Lavender signs in with OAuth and keeps the tokens encrypted on your server. An admin creates the Microsoft app once, with a step-by-step guide in Settings.",
+    gets: [
+      ["No app passwords", "Sign in the normal Microsoft way."],
+      ["Personal and work accounts", "The admin chooses who can sign in."],
+      ["Set up once", "A guide in Settings → Server walks an admin through making the Microsoft app."],
+    ],
+  },
+  "relay-smtp": {
+    short: "Send your domain's mail through SES, Postmark, Resend or any SMTP service.",
+    text: "When your server can't send mail straight out, this plugin carries it through Amazon SES, Postmark, Resend, Mailgun or any SMTP service you choose. Lavender signs every message with your domain's DKIM keys first; the plugin only delivers it.",
+    gets: [
+      ["Any SMTP service", "Server, port, encryption, user name and password or API key."],
+      ["Signed by you", "Messages leave already signed with your domain's DKIM keys."],
+    ],
+  },
+  "relay-cloudflare": {
+    short: "Send your domain's mail through Cloudflare Email Sending.",
+    text: "Send your own domains' mail through Cloudflare Email Sending, the partner of Email Routing. It works from a home server behind a tunnel, because nothing needs port 25. Lavender signs every message with your domain's DKIM keys first.",
+    gets: [
+      ["No port 25", "Works from home, behind a Cloudflare tunnel."],
+      ["Signed by you", "Messages leave already signed with your domain's DKIM keys."],
+    ],
+  },
   "package-tracker": {
     short: "Where every parcel in your mail is, right now.",
     text: "Shipping notices from Parcelwing, Lumen Freight and Hopper Post turn into one card that follows the parcel from Ordered to Delivered, and a Deliveries page lists everything on its way.",
