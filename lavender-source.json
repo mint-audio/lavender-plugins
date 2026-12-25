@@ -3,7 +3,7 @@
   "name": "Lavender",
   "description": "Plugins made by the people who make Lavender.",
   "key": "5BpoIMhBQ6xmWGQLPQ2/PgMegD/gPO6Ir3rB1SDkXvo=",
-  "serial": 1798175083,
+  "serial": 1798178171,
   "plugins": [
     {
       "id": "attachments",
@@ -16,6 +16,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "attachments/attachments-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 40143,
+              "sha256": "a6e27c15089ee0ebb994a02ce8cc625fced1a505f9a2a33843ebb0b0ab1c0f47"
+            },
+            "linux-x86_64": {
+              "file": "attachments/attachments-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 40143,
+              "sha256": "a6e27c15089ee0ebb994a02ce8cc625fced1a505f9a2a33843ebb0b0ab1c0f47"
+            },
+            "macos-aarch64": {
+              "file": "attachments/attachments-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 40143,
+              "sha256": "a6e27c15089ee0ebb994a02ce8cc625fced1a505f9a2a33843ebb0b0ab1c0f47"
+            },
+            "macos-x86_64": {
+              "file": "attachments/attachments-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 40143,
+              "sha256": "a6e27c15089ee0ebb994a02ce8cc625fced1a505f9a2a33843ebb0b0ab1c0f47"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -58,6 +83,31 @@
       "protocol": 1,
       "versions": [
         {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "batch-delivery/batch-delivery-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 7754,
+              "sha256": "8f8ab0eb98392a46154be263a8457d5c9e7775b23e4ed82cf1b8bb9de07bbf3f"
+            },
+            "linux-x86_64": {
+              "file": "batch-delivery/batch-delivery-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 7754,
+              "sha256": "8f8ab0eb98392a46154be263a8457d5c9e7775b23e4ed82cf1b8bb9de07bbf3f"
+            },
+            "macos-aarch64": {
+              "file": "batch-delivery/batch-delivery-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 7754,
+              "sha256": "8f8ab0eb98392a46154be263a8457d5c9e7775b23e4ed82cf1b8bb9de07bbf3f"
+            },
+            "macos-x86_64": {
+              "file": "batch-delivery/batch-delivery-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 7754,
+              "sha256": "8f8ab0eb98392a46154be263a8457d5c9e7775b23e4ed82cf1b8bb9de07bbf3f"
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "packages": {
             "linux-aarch64": {
@@ -96,6 +146,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "calendar/calendar-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 44170,
+              "sha256": "a3dee5e582a01e584a78ea835b0727060a5f0ca6cfb982aaf8e754f3b86096ad"
+            },
+            "linux-x86_64": {
+              "file": "calendar/calendar-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 44170,
+              "sha256": "a3dee5e582a01e584a78ea835b0727060a5f0ca6cfb982aaf8e754f3b86096ad"
+            },
+            "macos-aarch64": {
+              "file": "calendar/calendar-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 44170,
+              "sha256": "a3dee5e582a01e584a78ea835b0727060a5f0ca6cfb982aaf8e754f3b86096ad"
+            },
+            "macos-x86_64": {
+              "file": "calendar/calendar-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 44170,
+              "sha256": "a3dee5e582a01e584a78ea835b0727060a5f0ca6cfb982aaf8e754f3b86096ad"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -178,6 +253,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 41414,
+              "sha256": "c59e24c81d32a5a6e88441013d6608597bb034f82769153b4b3be7510c3c2217"
+            },
+            "linux-x86_64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 41414,
+              "sha256": "c59e24c81d32a5a6e88441013d6608597bb034f82769153b4b3be7510c3c2217"
+            },
+            "macos-aarch64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 41414,
+              "sha256": "c59e24c81d32a5a6e88441013d6608597bb034f82769153b4b3be7510c3c2217"
+            },
+            "macos-x86_64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 41414,
+              "sha256": "c59e24c81d32a5a6e88441013d6608597bb034f82769153b4b3be7510c3c2217"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -337,6 +437,31 @@
       "protocol": 1,
       "versions": [
         {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "insights/insights-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 41336,
+              "sha256": "525764b1881f0d5d00e25bb2ef4a812fd909acdba6873ce5bdb9f925f7f2359e"
+            },
+            "linux-x86_64": {
+              "file": "insights/insights-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 41336,
+              "sha256": "525764b1881f0d5d00e25bb2ef4a812fd909acdba6873ce5bdb9f925f7f2359e"
+            },
+            "macos-aarch64": {
+              "file": "insights/insights-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 41336,
+              "sha256": "525764b1881f0d5d00e25bb2ef4a812fd909acdba6873ce5bdb9f925f7f2359e"
+            },
+            "macos-x86_64": {
+              "file": "insights/insights-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 41336,
+              "sha256": "525764b1881f0d5d00e25bb2ef4a812fd909acdba6873ce5bdb9f925f7f2359e"
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "packages": {
             "linux-aarch64": {
@@ -374,6 +499,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "key-practice/key-practice-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 31895,
+              "sha256": "53ad0c3c2f4bfa28fdd29a2dd41bfeac6c6774708dae7ffe37fcdbc8284c5ce8"
+            },
+            "linux-x86_64": {
+              "file": "key-practice/key-practice-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 31895,
+              "sha256": "53ad0c3c2f4bfa28fdd29a2dd41bfeac6c6774708dae7ffe37fcdbc8284c5ce8"
+            },
+            "macos-aarch64": {
+              "file": "key-practice/key-practice-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 31895,
+              "sha256": "53ad0c3c2f4bfa28fdd29a2dd41bfeac6c6774708dae7ffe37fcdbc8284c5ce8"
+            },
+            "macos-x86_64": {
+              "file": "key-practice/key-practice-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 31895,
+              "sha256": "53ad0c3c2f4bfa28fdd29a2dd41bfeac6c6774708dae7ffe37fcdbc8284c5ce8"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -441,6 +591,31 @@
       "protocol": 1,
       "versions": [
         {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "mail-review/mail-review-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 44461,
+              "sha256": "56fee60ad7b41fc696f171d5396e6265e75a4d5714dda1649325214eea31c7d2"
+            },
+            "linux-x86_64": {
+              "file": "mail-review/mail-review-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 44461,
+              "sha256": "56fee60ad7b41fc696f171d5396e6265e75a4d5714dda1649325214eea31c7d2"
+            },
+            "macos-aarch64": {
+              "file": "mail-review/mail-review-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 44461,
+              "sha256": "56fee60ad7b41fc696f171d5396e6265e75a4d5714dda1649325214eea31c7d2"
+            },
+            "macos-x86_64": {
+              "file": "mail-review/mail-review-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 44461,
+              "sha256": "56fee60ad7b41fc696f171d5396e6265e75a4d5714dda1649325214eea31c7d2"
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "packages": {
             "linux-aarch64": {
@@ -484,6 +659,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "masked/masked-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 36238,
+              "sha256": "213c1593560982d0ff902ab51440ef2f9bb57a4106d751813debd9d2fdb1dad2"
+            },
+            "linux-x86_64": {
+              "file": "masked/masked-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 36238,
+              "sha256": "213c1593560982d0ff902ab51440ef2f9bb57a4106d751813debd9d2fdb1dad2"
+            },
+            "macos-aarch64": {
+              "file": "masked/masked-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 36238,
+              "sha256": "213c1593560982d0ff902ab51440ef2f9bb57a4106d751813debd9d2fdb1dad2"
+            },
+            "macos-x86_64": {
+              "file": "masked/masked-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 36238,
+              "sha256": "213c1593560982d0ff902ab51440ef2f9bb57a4106d751813debd9d2fdb1dad2"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -564,6 +764,31 @@
       "protocol": 1,
       "versions": [
         {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "newsletters/newsletters-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 40347,
+              "sha256": "0ec88a810a65ed0f5b0bfcd782ae3ea87240543f004008f4708f258d4c2fb251"
+            },
+            "linux-x86_64": {
+              "file": "newsletters/newsletters-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 40347,
+              "sha256": "0ec88a810a65ed0f5b0bfcd782ae3ea87240543f004008f4708f258d4c2fb251"
+            },
+            "macos-aarch64": {
+              "file": "newsletters/newsletters-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 40347,
+              "sha256": "0ec88a810a65ed0f5b0bfcd782ae3ea87240543f004008f4708f258d4c2fb251"
+            },
+            "macos-x86_64": {
+              "file": "newsletters/newsletters-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 40347,
+              "sha256": "0ec88a810a65ed0f5b0bfcd782ae3ea87240543f004008f4708f258d4c2fb251"
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "packages": {
             "linux-aarch64": {
@@ -585,6 +810,46 @@
               "file": "newsletters/newsletters-1.0.1-macos-x86_64.lavenderplugin",
               "bytes": 19011,
               "sha256": "7f60a3cab4a873668096669ec8f4dbbf73567a80e9afda3a06046ff9cb33a0d8"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "package-tracker",
+      "name": "Package Tracker",
+      "description": "Finds tracking numbers in your mail and shows where each parcel is. Fictional carriers only: Parcelwing, Lumen Freight and Hopper Post.",
+      "maker": "Lavender examples",
+      "icon": "package-tracker/icon.svg",
+      "resources": [
+        "classify",
+        "card",
+        "page"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "package-tracker/package-tracker-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 26836,
+              "sha256": "9ae0c6cd09854d5acbce24c2e2c979b0697f34ff5c8b9108e2e5dfaea484f88a"
+            },
+            "linux-x86_64": {
+              "file": "package-tracker/package-tracker-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 26836,
+              "sha256": "9ae0c6cd09854d5acbce24c2e2c979b0697f34ff5c8b9108e2e5dfaea484f88a"
+            },
+            "macos-aarch64": {
+              "file": "package-tracker/package-tracker-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 26836,
+              "sha256": "9ae0c6cd09854d5acbce24c2e2c979b0697f34ff5c8b9108e2e5dfaea484f88a"
+            },
+            "macos-x86_64": {
+              "file": "package-tracker/package-tracker-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 26836,
+              "sha256": "9ae0c6cd09854d5acbce24c2e2c979b0697f34ff5c8b9108e2e5dfaea484f88a"
             }
           }
         }
@@ -681,6 +946,31 @@
       "protocol": 1,
       "versions": [
         {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "reply-later/reply-later-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 42088,
+              "sha256": "88ab0510d310eef594644aed9e97d13cb39a0fe235c648300250289116189df2"
+            },
+            "linux-x86_64": {
+              "file": "reply-later/reply-later-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 42088,
+              "sha256": "88ab0510d310eef594644aed9e97d13cb39a0fe235c648300250289116189df2"
+            },
+            "macos-aarch64": {
+              "file": "reply-later/reply-later-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 42088,
+              "sha256": "88ab0510d310eef594644aed9e97d13cb39a0fe235c648300250289116189df2"
+            },
+            "macos-x86_64": {
+              "file": "reply-later/reply-later-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 42088,
+              "sha256": "88ab0510d310eef594644aed9e97d13cb39a0fe235c648300250289116189df2"
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "packages": {
             "linux-aarch64": {
@@ -721,6 +1011,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "screener/screener-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 42544,
+              "sha256": "a8a4cc4fbb3706df638cec667b24a11f6c50a07ca16afdcf2e09c70796be6008"
+            },
+            "linux-x86_64": {
+              "file": "screener/screener-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 42544,
+              "sha256": "a8a4cc4fbb3706df638cec667b24a11f6c50a07ca16afdcf2e09c70796be6008"
+            },
+            "macos-aarch64": {
+              "file": "screener/screener-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 42544,
+              "sha256": "a8a4cc4fbb3706df638cec667b24a11f6c50a07ca16afdcf2e09c70796be6008"
+            },
+            "macos-x86_64": {
+              "file": "screener/screener-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 42544,
+              "sha256": "a8a4cc4fbb3706df638cec667b24a11f6c50a07ca16afdcf2e09c70796be6008"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -838,6 +1153,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "templates/templates-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 42561,
+              "sha256": "0f292e3cea1c12197b1918d47862d0e2be53a8d0883e09aae37c56b8583347e3"
+            },
+            "linux-x86_64": {
+              "file": "templates/templates-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 42561,
+              "sha256": "0f292e3cea1c12197b1918d47862d0e2be53a8d0883e09aae37c56b8583347e3"
+            },
+            "macos-aarch64": {
+              "file": "templates/templates-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 42561,
+              "sha256": "0f292e3cea1c12197b1918d47862d0e2be53a8d0883e09aae37c56b8583347e3"
+            },
+            "macos-x86_64": {
+              "file": "templates/templates-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 42561,
+              "sha256": "0f292e3cea1c12197b1918d47862d0e2be53a8d0883e09aae37c56b8583347e3"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -958,6 +1298,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "unsubscribe/unsubscribe-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 42706,
+              "sha256": "5cbf92bf1155687adc0ac010a6780c605b0c7e0187711944c7f2aaf262467567"
+            },
+            "linux-x86_64": {
+              "file": "unsubscribe/unsubscribe-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 42706,
+              "sha256": "5cbf92bf1155687adc0ac010a6780c605b0c7e0187711944c7f2aaf262467567"
+            },
+            "macos-aarch64": {
+              "file": "unsubscribe/unsubscribe-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 42706,
+              "sha256": "5cbf92bf1155687adc0ac010a6780c605b0c7e0187711944c7f2aaf262467567"
+            },
+            "macos-x86_64": {
+              "file": "unsubscribe/unsubscribe-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 42706,
+              "sha256": "5cbf92bf1155687adc0ac010a6780c605b0c7e0187711944c7f2aaf262467567"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
