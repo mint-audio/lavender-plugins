@@ -3,12 +3,13 @@
   "name": "Lavender",
   "description": "Plugins made by the people who make Lavender.",
   "key": "5BpoIMhBQ6xmWGQLPQ2/PgMegD/gPO6Ir3rB1SDkXvo=",
-  "serial": 1798184100,
+  "serial": 1798617637,
   "plugins": [
     {
       "id": "attachments",
       "name": "Attachments",
       "description": "Every file and picture in your mail in one gallery: filter by type or by person, and open the conversation it came in.",
+      "category": "mail",
       "maker": "Lavender",
       "icon": "attachments/icon.svg",
       "resources": [
@@ -16,6 +17,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "attachments/attachments-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 42050,
+              "sha256": "3338e8995bf86ad95b79c9156906be42c562af5eac9632318f8febc64ea26bc7"
+            },
+            "linux-x86_64": {
+              "file": "attachments/attachments-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 42050,
+              "sha256": "3338e8995bf86ad95b79c9156906be42c562af5eac9632318f8febc64ea26bc7"
+            },
+            "macos-aarch64": {
+              "file": "attachments/attachments-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 42050,
+              "sha256": "3338e8995bf86ad95b79c9156906be42c562af5eac9632318f8febc64ea26bc7"
+            },
+            "macos-x86_64": {
+              "file": "attachments/attachments-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 42050,
+              "sha256": "3338e8995bf86ad95b79c9156906be42c562af5eac9632318f8febc64ea26bc7"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -72,6 +98,7 @@
       "id": "batch-delivery",
       "name": "Batch Delivery",
       "description": "Mail arrives in a few calm batches a day, at the times you pick. Codes, VIPs and replies to your own conversations still come right away.",
+      "category": "flow",
       "maker": "Lavender",
       "icon": "batch-delivery/icon.svg",
       "resources": [
@@ -82,6 +109,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "batch-delivery/batch-delivery-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 9582,
+              "sha256": "5bf57909ad009655381e9e21544bd56d46552510805c444180c5cbf9c1f99569"
+            },
+            "linux-x86_64": {
+              "file": "batch-delivery/batch-delivery-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 9582,
+              "sha256": "5bf57909ad009655381e9e21544bd56d46552510805c444180c5cbf9c1f99569"
+            },
+            "macos-aarch64": {
+              "file": "batch-delivery/batch-delivery-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 9582,
+              "sha256": "5bf57909ad009655381e9e21544bd56d46552510805c444180c5cbf9c1f99569"
+            },
+            "macos-x86_64": {
+              "file": "batch-delivery/batch-delivery-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 9582,
+              "sha256": "5bf57909ad009655381e9e21544bd56d46552510805c444180c5cbf9c1f99569"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -138,6 +190,7 @@
       "id": "calendar",
       "name": "Calendar",
       "description": "Invitations become a card with Accept, Maybe and Decline that drafts a proper calendar reply for you to send, and Agenda lists every upcoming event in your mail with clashes marked. It reads your address to answer as you.",
+      "category": "mail",
       "maker": "Lavender",
       "icon": "calendar/icon.svg",
       "resources": [
@@ -146,6 +199,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "calendar/calendar-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 46051,
+              "sha256": "dcc2354eeb3901089839fd473e18261c7eaaf25345da81ab3414d4329a4cb173"
+            },
+            "linux-x86_64": {
+              "file": "calendar/calendar-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 46051,
+              "sha256": "dcc2354eeb3901089839fd473e18261c7eaaf25345da81ab3414d4329a4cb173"
+            },
+            "macos-aarch64": {
+              "file": "calendar/calendar-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 46051,
+              "sha256": "dcc2354eeb3901089839fd473e18261c7eaaf25345da81ab3414d4329a4cb173"
+            },
+            "macos-x86_64": {
+              "file": "calendar/calendar-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 46051,
+              "sha256": "dcc2354eeb3901089839fd473e18261c7eaaf25345da81ab3414d4329a4cb173"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -202,6 +280,7 @@
       "id": "deliverability",
       "name": "Deliverability",
       "description": "A health ring for every domain this server hosts, a test you can send yourself with SPF, DKIM and DMARC badges, a short Monday digest, and a heads-up when something breaks. For admins.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "deliverability/icon.svg",
       "resources": [
@@ -212,6 +291,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "deliverability/deliverability-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 10351,
+              "sha256": "858d19d522de0d75191319f5d6f81f592426c04422ae1bbc8a4f95fc18963571"
+            },
+            "linux-x86_64": {
+              "file": "deliverability/deliverability-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 10351,
+              "sha256": "858d19d522de0d75191319f5d6f81f592426c04422ae1bbc8a4f95fc18963571"
+            },
+            "macos-aarch64": {
+              "file": "deliverability/deliverability-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 10351,
+              "sha256": "858d19d522de0d75191319f5d6f81f592426c04422ae1bbc8a4f95fc18963571"
+            },
+            "macos-x86_64": {
+              "file": "deliverability/deliverability-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 10351,
+              "sha256": "858d19d522de0d75191319f5d6f81f592426c04422ae1bbc8a4f95fc18963571"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -243,6 +347,7 @@
       "id": "dmarc-reports",
       "name": "DMARC reports",
       "description": "Reads the daily DMARC and TLS reports mail providers send to dmarc@ and tls-reports@ on your domain, and shows who sends mail as you, what passes, what doesn't, and when it's safe to turn on p=reject.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "dmarc-reports/icon.svg",
       "resources": [
@@ -253,6 +358,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 43239,
+              "sha256": "df35a57c30cc67810be1ef78e81239007d070572c0d17762b53b41716c16172d"
+            },
+            "linux-x86_64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 43239,
+              "sha256": "df35a57c30cc67810be1ef78e81239007d070572c0d17762b53b41716c16172d"
+            },
+            "macos-aarch64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 43239,
+              "sha256": "df35a57c30cc67810be1ef78e81239007d070572c0d17762b53b41716c16172d"
+            },
+            "macos-x86_64": {
+              "file": "dmarc-reports/dmarc-reports-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 43239,
+              "sha256": "df35a57c30cc67810be1ef78e81239007d070572c0d17762b53b41716c16172d"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -309,6 +439,7 @@
       "id": "follow-up",
       "name": "Follow-up",
       "description": "Notices when something you sent got no answer after a few days, and gives you a gentle nudge to follow up.",
+      "category": "flow",
       "maker": "Lavender",
       "icon": "follow-up/icon.svg",
       "resources": [
@@ -317,6 +448,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "follow-up/follow-up-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 8345,
+              "sha256": "d57bd8b6d236e43883af074fba4e005e6747b529039bd5ea90cf272ce9618a91"
+            },
+            "linux-x86_64": {
+              "file": "follow-up/follow-up-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 8345,
+              "sha256": "d57bd8b6d236e43883af074fba4e005e6747b529039bd5ea90cf272ce9618a91"
+            },
+            "macos-aarch64": {
+              "file": "follow-up/follow-up-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 8345,
+              "sha256": "d57bd8b6d236e43883af074fba4e005e6747b529039bd5ea90cf272ce9618a91"
+            },
+            "macos-x86_64": {
+              "file": "follow-up/follow-up-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 8345,
+              "sha256": "d57bd8b6d236e43883af074fba4e005e6747b529039bd5ea90cf272ce9618a91"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -348,6 +504,7 @@
       "id": "garden",
       "name": "Lavender Garden",
       "description": "Every day you reach Inbox Zero, a sprig of lavender grows. Streaks lay beds, seasons turn, and a flower book keeps your milestones. Missed days only pause it.",
+      "category": "fun",
       "maker": "Lavender",
       "icon": "garden/icon.svg",
       "resources": [
@@ -358,6 +515,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "garden/garden-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 17506,
+              "sha256": "a0ee60041caae445ac85731fe39118742c425f32030130dc575720b13a394bf9"
+            },
+            "linux-x86_64": {
+              "file": "garden/garden-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 17506,
+              "sha256": "a0ee60041caae445ac85731fe39118742c425f32030130dc575720b13a394bf9"
+            },
+            "macos-aarch64": {
+              "file": "garden/garden-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 17506,
+              "sha256": "a0ee60041caae445ac85731fe39118742c425f32030130dc575720b13a394bf9"
+            },
+            "macos-x86_64": {
+              "file": "garden/garden-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 17506,
+              "sha256": "a0ee60041caae445ac85731fe39118742c425f32030130dc575720b13a394bf9"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -389,6 +571,7 @@
       "id": "google-signin",
       "name": "Google sign-in",
       "description": "Sign in with Google to add Gmail and Google Workspace mail. No app passwords: Lavender signs in with OAuth and keeps the tokens encrypted on your server.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "google-signin/icon.svg",
       "resources": [
@@ -397,6 +580,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "google-signin/google-signin-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 11593,
+              "sha256": "4e9391629b724b84e5a34b7009ded491bd9b63ac4323acd56c8d4204e84f5390"
+            },
+            "linux-x86_64": {
+              "file": "google-signin/google-signin-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 11593,
+              "sha256": "4e9391629b724b84e5a34b7009ded491bd9b63ac4323acd56c8d4204e84f5390"
+            },
+            "macos-aarch64": {
+              "file": "google-signin/google-signin-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 11593,
+              "sha256": "4e9391629b724b84e5a34b7009ded491bd9b63ac4323acd56c8d4204e84f5390"
+            },
+            "macos-x86_64": {
+              "file": "google-signin/google-signin-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 11593,
+              "sha256": "4e9391629b724b84e5a34b7009ded491bd9b63ac4323acd56c8d4204e84f5390"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -428,6 +636,7 @@
       "id": "insights",
       "name": "Insights",
       "description": "See who writes to you most, how much of your mail comes from people, how quickly you reply, and which senders you never open, with Unsubscribe and Sweep right there. Everything is counted on your own server.",
+      "category": "mail",
       "maker": "Lavender",
       "icon": "insights/icon.svg",
       "resources": [
@@ -436,6 +645,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "insights/insights-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 43234,
+              "sha256": "288b73ca69b6f9101d2727e259d42811ca0a2767b98c205d207d37419ce2ea53"
+            },
+            "linux-x86_64": {
+              "file": "insights/insights-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 43234,
+              "sha256": "288b73ca69b6f9101d2727e259d42811ca0a2767b98c205d207d37419ce2ea53"
+            },
+            "macos-aarch64": {
+              "file": "insights/insights-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 43234,
+              "sha256": "288b73ca69b6f9101d2727e259d42811ca0a2767b98c205d207d37419ce2ea53"
+            },
+            "macos-x86_64": {
+              "file": "insights/insights-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 43234,
+              "sha256": "288b73ca69b6f9101d2727e259d42811ca0a2767b98c205d207d37419ce2ea53"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -492,6 +726,7 @@
       "id": "key-practice",
       "name": "Key practice",
       "description": "A triage race through twenty pretend messages with the real shortcuts: j, k, e, b, p and #. Shows your time and accuracy, keeps your best, and doubles as the shortcuts tutorial.",
+      "category": "fun",
       "maker": "Lavender",
       "icon": "key-practice/icon.svg",
       "resources": [
@@ -499,6 +734,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "key-practice/key-practice-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 33802,
+              "sha256": "b582fb909fc6c45d282280fda0129d1a92be0584c2144c9e4747420a759679a8"
+            },
+            "linux-x86_64": {
+              "file": "key-practice/key-practice-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 33802,
+              "sha256": "b582fb909fc6c45d282280fda0129d1a92be0584c2144c9e4747420a759679a8"
+            },
+            "macos-aarch64": {
+              "file": "key-practice/key-practice-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 33802,
+              "sha256": "b582fb909fc6c45d282280fda0129d1a92be0584c2144c9e4747420a759679a8"
+            },
+            "macos-x86_64": {
+              "file": "key-practice/key-practice-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 33802,
+              "sha256": "b582fb909fc6c45d282280fda0129d1a92be0584c2144c9e4747420a759679a8"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -555,6 +815,7 @@
       "id": "lavender-spam",
       "name": "Lavender Spam Filter",
       "description": "Lavender's own spam and phishing filter. Learns from Report spam and Not spam, explains every decision in plain words, never sends your contacts' mail to Spam, and checks your own mail before you send it.",
+      "category": "safety",
       "maker": "Lavender",
       "icon": "lavender-spam/icon.svg",
       "resources": [
@@ -564,6 +825,16 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.1",
+          "packages": {
+            "linux-x86_64": {
+              "file": "lavender-spam/lavender-spam-1.0.1-linux-x86_64.lavenderplugin",
+              "bytes": 1587542,
+              "sha256": "c09646dbec75e4a802407655b29666288623e100a5d2699512fbf69a9caa7e0f"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -580,6 +851,7 @@
       "id": "mail-review",
       "name": "Mail review",
       "description": "A little weekly card about your week in mail every Sunday evening, and a year-end Lavender Wrapped. It only keeps counts (how many you cleared, received and sent, and your Inbox Zero days), never who or what. Erase them any time.",
+      "category": "flow",
       "maker": "Lavender",
       "icon": "mail-review/icon.svg",
       "resources": [
@@ -590,6 +862,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "mail-review/mail-review-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 46330,
+              "sha256": "652c81b3535c28ec80a5e43fbf8297d2ab0f94e5da07dadb533dfb0e5d599fae"
+            },
+            "linux-x86_64": {
+              "file": "mail-review/mail-review-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 46330,
+              "sha256": "652c81b3535c28ec80a5e43fbf8297d2ab0f94e5da07dadb533dfb0e5d599fae"
+            },
+            "macos-aarch64": {
+              "file": "mail-review/mail-review-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 46330,
+              "sha256": "652c81b3535c28ec80a5e43fbf8297d2ab0f94e5da07dadb533dfb0e5d599fae"
+            },
+            "macos-x86_64": {
+              "file": "mail-review/mail-review-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 46330,
+              "sha256": "652c81b3535c28ec80a5e43fbf8297d2ab0f94e5da07dadb533dfb0e5d599fae"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -646,6 +943,7 @@
       "id": "mango",
       "name": "Mango",
       "description": "Add a meeting room to the mail you are writing, or start a call about a conversation. The room's link goes into the mail, and you get your own link as host. Needs a Mango on your server.",
+      "category": "apothecary",
       "maker": "Lavender",
       "icon": "mango/icon.svg",
       "resources": [
@@ -654,6 +952,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.1",
+          "packages": {
+            "linux-aarch64": {
+              "file": "mango/mango-1.0.1-linux-aarch64.lavenderplugin",
+              "bytes": 8716,
+              "sha256": "5d8f7faf11dd3a001538fa5c474cb7e869dba9cbc76325c061f0210fa0e17849"
+            },
+            "linux-x86_64": {
+              "file": "mango/mango-1.0.1-linux-x86_64.lavenderplugin",
+              "bytes": 8716,
+              "sha256": "5d8f7faf11dd3a001538fa5c474cb7e869dba9cbc76325c061f0210fa0e17849"
+            },
+            "macos-aarch64": {
+              "file": "mango/mango-1.0.1-macos-aarch64.lavenderplugin",
+              "bytes": 8716,
+              "sha256": "5d8f7faf11dd3a001538fa5c474cb7e869dba9cbc76325c061f0210fa0e17849"
+            },
+            "macos-x86_64": {
+              "file": "mango/mango-1.0.1-macos-x86_64.lavenderplugin",
+              "bytes": 8716,
+              "sha256": "5d8f7faf11dd3a001538fa5c474cb7e869dba9cbc76325c061f0210fa0e17849"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -685,6 +1008,7 @@
       "id": "masked",
       "name": "Masked addresses",
       "description": "Make an address like quiet-otter-42@yourdomain for every site, see which ones leak, and retire them in one tap. Needs a mailbox on a domain this server hosts.",
+      "category": "safety",
       "maker": "Lavender",
       "icon": "masked/icon.svg",
       "resources": [
@@ -698,6 +1022,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "masked/masked-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 38001,
+              "sha256": "268b35309d4c44d4f21f7f6e346087c8754ccacd2b67dd37f219610af7355b7d"
+            },
+            "linux-x86_64": {
+              "file": "masked/masked-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 38001,
+              "sha256": "268b35309d4c44d4f21f7f6e346087c8754ccacd2b67dd37f219610af7355b7d"
+            },
+            "macos-aarch64": {
+              "file": "masked/masked-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 38001,
+              "sha256": "268b35309d4c44d4f21f7f6e346087c8754ccacd2b67dd37f219610af7355b7d"
+            },
+            "macos-x86_64": {
+              "file": "masked/masked-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 38001,
+              "sha256": "268b35309d4c44d4f21f7f6e346087c8754ccacd2b67dd37f219610af7355b7d"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -754,6 +1103,7 @@
       "id": "melon",
       "name": "Melon",
       "description": "Show a conversation to a channel in Melon, your own team chat: the subject, who it is from, the first lines and a link back. Needs your own Melon.",
+      "category": "apothecary",
       "maker": "Lavender",
       "icon": "melon/icon.svg",
       "resources": [
@@ -762,6 +1112,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "melon/melon-1.1.0-linux-aarch64.lavenderplugin",
+              "bytes": 8444,
+              "sha256": "5cc129aecd29b67760f2598d6c6a19eb98f3f85feb2de77f3ac034f4b5fb65a8"
+            },
+            "linux-x86_64": {
+              "file": "melon/melon-1.1.0-linux-x86_64.lavenderplugin",
+              "bytes": 8444,
+              "sha256": "5cc129aecd29b67760f2598d6c6a19eb98f3f85feb2de77f3ac034f4b5fb65a8"
+            },
+            "macos-aarch64": {
+              "file": "melon/melon-1.1.0-macos-aarch64.lavenderplugin",
+              "bytes": 8444,
+              "sha256": "5cc129aecd29b67760f2598d6c6a19eb98f3f85feb2de77f3ac034f4b5fb65a8"
+            },
+            "macos-x86_64": {
+              "file": "melon/melon-1.1.0-macos-x86_64.lavenderplugin",
+              "bytes": 8444,
+              "sha256": "5cc129aecd29b67760f2598d6c6a19eb98f3f85feb2de77f3ac034f4b5fb65a8"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -793,6 +1168,7 @@
       "id": "ms-signin",
       "name": "Microsoft sign-in",
       "description": "Sign in with Microsoft to add Outlook.com, Hotmail, Live, MSN and Microsoft 365 mail. No app passwords: Lavender signs in with OAuth and keeps the tokens encrypted on your server.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "ms-signin/icon.svg",
       "resources": [
@@ -801,6 +1177,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "ms-signin/ms-signin-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 12145,
+              "sha256": "d16cf31da430c54f97d02c2d2d2631bf6b1f6a6beb29532bd12898db28f9bdc7"
+            },
+            "linux-x86_64": {
+              "file": "ms-signin/ms-signin-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 12145,
+              "sha256": "d16cf31da430c54f97d02c2d2d2631bf6b1f6a6beb29532bd12898db28f9bdc7"
+            },
+            "macos-aarch64": {
+              "file": "ms-signin/ms-signin-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 12145,
+              "sha256": "d16cf31da430c54f97d02c2d2d2631bf6b1f6a6beb29532bd12898db28f9bdc7"
+            },
+            "macos-x86_64": {
+              "file": "ms-signin/ms-signin-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 12145,
+              "sha256": "d16cf31da430c54f97d02c2d2d2631bf6b1f6a6beb29532bd12898db28f9bdc7"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -832,6 +1233,7 @@
       "id": "nettle",
       "name": "Nettle",
       "description": "Turn an alert mail into an incident in Nettle, and see what is down beside your inbox. Needs your own Nettle.",
+      "category": "apothecary",
       "maker": "Lavender",
       "icon": "nettle/icon.svg",
       "resources": [
@@ -841,6 +1243,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "nettle/nettle-1.1.0-linux-aarch64.lavenderplugin",
+              "bytes": 8045,
+              "sha256": "822f87b382d31c0ad79224ef6681450dbb6db60f75b80d75388d2e7db4b08733"
+            },
+            "linux-x86_64": {
+              "file": "nettle/nettle-1.1.0-linux-x86_64.lavenderplugin",
+              "bytes": 8045,
+              "sha256": "822f87b382d31c0ad79224ef6681450dbb6db60f75b80d75388d2e7db4b08733"
+            },
+            "macos-aarch64": {
+              "file": "nettle/nettle-1.1.0-macos-aarch64.lavenderplugin",
+              "bytes": 8045,
+              "sha256": "822f87b382d31c0ad79224ef6681450dbb6db60f75b80d75388d2e7db4b08733"
+            },
+            "macos-x86_64": {
+              "file": "nettle/nettle-1.1.0-macos-x86_64.lavenderplugin",
+              "bytes": 8045,
+              "sha256": "822f87b382d31c0ad79224ef6681450dbb6db60f75b80d75388d2e7db4b08733"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -872,6 +1299,7 @@
       "id": "newsletters",
       "name": "Newsletters",
       "description": "Gathers your newsletters into Reading, a calm feed with read times, Save for later and one-tap unsubscribe. It reads a newsletter's HTML only to spot an unsubscribe link when the sender doesn't announce its list in the headers; nothing leaves your server.",
+      "category": "flow",
       "maker": "Lavender",
       "icon": "newsletters/icon.svg",
       "resources": [
@@ -881,6 +1309,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "newsletters/newsletters-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 42235,
+              "sha256": "62d289a965d0705eb50eab37621f9b34c9b8c38d8c0344c1a629f9db475e629b"
+            },
+            "linux-x86_64": {
+              "file": "newsletters/newsletters-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 42235,
+              "sha256": "62d289a965d0705eb50eab37621f9b34c9b8c38d8c0344c1a629f9db475e629b"
+            },
+            "macos-aarch64": {
+              "file": "newsletters/newsletters-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 42235,
+              "sha256": "62d289a965d0705eb50eab37621f9b34c9b8c38d8c0344c1a629f9db475e629b"
+            },
+            "macos-x86_64": {
+              "file": "newsletters/newsletters-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 42235,
+              "sha256": "62d289a965d0705eb50eab37621f9b34c9b8c38d8c0344c1a629f9db475e629b"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -937,6 +1390,7 @@
       "id": "package-tracker",
       "name": "Package Tracker",
       "description": "Finds tracking numbers in your mail and shows where each parcel is. Fictional carriers only: Parcelwing, Lumen Freight and Hopper Post.",
+      "category": "mail",
       "maker": "Lavender examples",
       "icon": "package-tracker/icon.svg",
       "resources": [
@@ -946,6 +1400,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "package-tracker/package-tracker-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 26845,
+              "sha256": "81345d48ad6cce6258137d448959418f2e164f11e460918df526f0a1296e546e"
+            },
+            "linux-x86_64": {
+              "file": "package-tracker/package-tracker-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 26845,
+              "sha256": "81345d48ad6cce6258137d448959418f2e164f11e460918df526f0a1296e546e"
+            },
+            "macos-aarch64": {
+              "file": "package-tracker/package-tracker-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 26845,
+              "sha256": "81345d48ad6cce6258137d448959418f2e164f11e460918df526f0a1296e546e"
+            },
+            "macos-x86_64": {
+              "file": "package-tracker/package-tracker-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 26845,
+              "sha256": "81345d48ad6cce6258137d448959418f2e164f11e460918df526f0a1296e546e"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -974,9 +1453,50 @@
       ]
     },
     {
+      "id": "quick-replies",
+      "name": "Quick Replies",
+      "description": "Short, friendly replies in one tap: thanks, on it, later, or one you describe in a few words.",
+      "category": "writing",
+      "maker": "Lavender examples",
+      "icon": "quick-replies/icon.svg",
+      "resources": [
+        "compose",
+        "action"
+      ],
+      "protocol": 1,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "quick-replies/quick-replies-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 3574,
+              "sha256": "458c7874a9f3126e2807158ebe2f1d970b0ac031d8e8053c430b13448c6739fb"
+            },
+            "linux-x86_64": {
+              "file": "quick-replies/quick-replies-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 3574,
+              "sha256": "458c7874a9f3126e2807158ebe2f1d970b0ac031d8e8053c430b13448c6739fb"
+            },
+            "macos-aarch64": {
+              "file": "quick-replies/quick-replies-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 3574,
+              "sha256": "458c7874a9f3126e2807158ebe2f1d970b0ac031d8e8053c430b13448c6739fb"
+            },
+            "macos-x86_64": {
+              "file": "quick-replies/quick-replies-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 3574,
+              "sha256": "458c7874a9f3126e2807158ebe2f1d970b0ac031d8e8053c430b13448c6739fb"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "relay-cloudflare",
       "name": "Cloudflare Email Sending",
       "description": "Send your own domains' mail through Cloudflare Email Sending, the partner of Email Routing. Works from a home server behind a tunnel: nothing needs port 25. Lavender signs every message with your domain's DKIM keys first.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "relay-cloudflare/icon.svg",
       "resources": [
@@ -984,6 +1504,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 9992,
+              "sha256": "e039785ed72d93d2c7c42f1f1a1561daebd55be67be1964a1b25b1215d01775b"
+            },
+            "linux-x86_64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 9992,
+              "sha256": "e039785ed72d93d2c7c42f1f1a1561daebd55be67be1964a1b25b1215d01775b"
+            },
+            "macos-aarch64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 9992,
+              "sha256": "e039785ed72d93d2c7c42f1f1a1561daebd55be67be1964a1b25b1215d01775b"
+            },
+            "macos-x86_64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 9992,
+              "sha256": "e039785ed72d93d2c7c42f1f1a1561daebd55be67be1964a1b25b1215d01775b"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1015,6 +1560,7 @@
       "id": "relay-smtp",
       "name": "SMTP relay",
       "description": "Send your own domains' mail through Amazon SES, Postmark, Resend, Mailgun or any SMTP service. Lavender signs every message with your domain's DKIM keys first; this plugin only carries it there.",
+      "category": "accounts",
       "maker": "Lavender",
       "icon": "relay-smtp/icon.svg",
       "resources": [
@@ -1022,6 +1568,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "relay-smtp/relay-smtp-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 10728,
+              "sha256": "265d09db2ca576a40662cc81c9c69ad04ed9ff3ad5dafffc37e8ca6627b3d801"
+            },
+            "linux-x86_64": {
+              "file": "relay-smtp/relay-smtp-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 10728,
+              "sha256": "265d09db2ca576a40662cc81c9c69ad04ed9ff3ad5dafffc37e8ca6627b3d801"
+            },
+            "macos-aarch64": {
+              "file": "relay-smtp/relay-smtp-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 10728,
+              "sha256": "265d09db2ca576a40662cc81c9c69ad04ed9ff3ad5dafffc37e8ca6627b3d801"
+            },
+            "macos-x86_64": {
+              "file": "relay-smtp/relay-smtp-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 10728,
+              "sha256": "265d09db2ca576a40662cc81c9c69ad04ed9ff3ad5dafffc37e8ca6627b3d801"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1053,6 +1624,7 @@
       "id": "reply-later",
       "name": "Reply Later",
       "description": "Put conversations that need a proper answer on a stack, then work through them in one focused run when you have the time.",
+      "category": "flow",
       "maker": "Lavender",
       "icon": "reply-later/icon.svg",
       "resources": [
@@ -1063,6 +1635,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "reply-later/reply-later-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 43955,
+              "sha256": "26be0752ba6562d15e5ff4b0a2edf40c099c1c9574ca8b9e7d92cd6c6ac332c1"
+            },
+            "linux-x86_64": {
+              "file": "reply-later/reply-later-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 43955,
+              "sha256": "26be0752ba6562d15e5ff4b0a2edf40c099c1c9574ca8b9e7d92cd6c6ac332c1"
+            },
+            "macos-aarch64": {
+              "file": "reply-later/reply-later-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 43955,
+              "sha256": "26be0752ba6562d15e5ff4b0a2edf40c099c1c9574ca8b9e7d92cd6c6ac332c1"
+            },
+            "macos-x86_64": {
+              "file": "reply-later/reply-later-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 43955,
+              "sha256": "26be0752ba6562d15e5ff4b0a2edf40c099c1c9574ca8b9e7d92cd6c6ac332c1"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -1119,6 +1716,7 @@
       "id": "sage",
       "name": "Sage",
       "description": "Put an invitation or a date from a mail into your calendar in Sage and see what it clashes with, and see what is next beside your inbox. Needs your own Sage.",
+      "category": "apothecary",
       "maker": "Lavender",
       "icon": "sage/icon.svg",
       "resources": [
@@ -1128,6 +1726,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "sage/sage-1.1.0-linux-aarch64.lavenderplugin",
+              "bytes": 11187,
+              "sha256": "ca29cb3c1a665cea81ac69c4ab9fab2fd1db93a31242617c3418358632c20135"
+            },
+            "linux-x86_64": {
+              "file": "sage/sage-1.1.0-linux-x86_64.lavenderplugin",
+              "bytes": 11187,
+              "sha256": "ca29cb3c1a665cea81ac69c4ab9fab2fd1db93a31242617c3418358632c20135"
+            },
+            "macos-aarch64": {
+              "file": "sage/sage-1.1.0-macos-aarch64.lavenderplugin",
+              "bytes": 11187,
+              "sha256": "ca29cb3c1a665cea81ac69c4ab9fab2fd1db93a31242617c3418358632c20135"
+            },
+            "macos-x86_64": {
+              "file": "sage/sage-1.1.0-macos-x86_64.lavenderplugin",
+              "bytes": 11187,
+              "sha256": "ca29cb3c1a665cea81ac69c4ab9fab2fd1db93a31242617c3418358632c20135"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -1159,6 +1782,7 @@
       "id": "screener",
       "name": "Screener",
       "description": "People who write to you for the first time wait in the Screener until you say yes. Say no and their mail stays out of sight.",
+      "category": "safety",
       "maker": "Lavender",
       "icon": "screener/icon.svg",
       "resources": [
@@ -1169,6 +1793,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "screener/screener-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 44416,
+              "sha256": "50780f1d0b27e01ffeae2a56bc76ab4e1fc21ecd511eedd6ddbda964235ad419"
+            },
+            "linux-x86_64": {
+              "file": "screener/screener-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 44416,
+              "sha256": "50780f1d0b27e01ffeae2a56bc76ab4e1fc21ecd511eedd6ddbda964235ad419"
+            },
+            "macos-aarch64": {
+              "file": "screener/screener-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 44416,
+              "sha256": "50780f1d0b27e01ffeae2a56bc76ab4e1fc21ecd511eedd6ddbda964235ad419"
+            },
+            "macos-x86_64": {
+              "file": "screener/screener-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 44416,
+              "sha256": "50780f1d0b27e01ffeae2a56bc76ab4e1fc21ecd511eedd6ddbda964235ad419"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -1225,6 +1874,7 @@
       "id": "seasons",
       "name": "Seasons",
       "description": "Inbox Zero scenes for the time of year: a lavender field, summer sun, autumn leaves, first snow, and a few special nights. Both hemispheres.",
+      "category": "fun",
       "maker": "Lavender",
       "icon": "seasons/icon.svg",
       "resources": [
@@ -1232,6 +1882,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "seasons/seasons-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 38039,
+              "sha256": "56ff5c4aba998bf2236bf49e6ff7c32e8356ae1ac3ea60f3aa4fe86deaca633f"
+            },
+            "linux-x86_64": {
+              "file": "seasons/seasons-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 38039,
+              "sha256": "56ff5c4aba998bf2236bf49e6ff7c32e8356ae1ac3ea60f3aa4fe86deaca633f"
+            },
+            "macos-aarch64": {
+              "file": "seasons/seasons-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 38039,
+              "sha256": "56ff5c4aba998bf2236bf49e6ff7c32e8356ae1ac3ea60f3aa4fe86deaca633f"
+            },
+            "macos-x86_64": {
+              "file": "seasons/seasons-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 38039,
+              "sha256": "56ff5c4aba998bf2236bf49e6ff7c32e8356ae1ac3ea60f3aa4fe86deaca633f"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1263,6 +1938,7 @@
       "id": "sounds",
       "name": "Sounds",
       "description": "Little sounds for done, sweep, send, Inbox Zero and new mail: Soft wood, Wind chimes and Typewriter, with matching haptics on phones. All original, made for Lavender.",
+      "category": "fun",
       "maker": "Lavender",
       "icon": "sounds/icon.svg",
       "resources": [
@@ -1270,6 +1946,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "sounds/sounds-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 212758,
+              "sha256": "a77e32627d6e97e32f43d6b01ac2e2fa3d0de4c2e4ce669c75b6f3e73efa745f"
+            },
+            "linux-x86_64": {
+              "file": "sounds/sounds-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 212758,
+              "sha256": "a77e32627d6e97e32f43d6b01ac2e2fa3d0de4c2e4ce669c75b6f3e73efa745f"
+            },
+            "macos-aarch64": {
+              "file": "sounds/sounds-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 212758,
+              "sha256": "a77e32627d6e97e32f43d6b01ac2e2fa3d0de4c2e4ce669c75b6f3e73efa745f"
+            },
+            "macos-x86_64": {
+              "file": "sounds/sounds-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 212758,
+              "sha256": "a77e32627d6e97e32f43d6b01ac2e2fa3d0de4c2e4ce669c75b6f3e73efa745f"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1301,6 +2002,7 @@
       "id": "squash",
       "name": "Squash",
       "description": "Keep a conversation as a page in Squash, your own wiki: the subject as its title, who wrote when, and a link back to the mail. Needs your own Squash.",
+      "category": "apothecary",
       "maker": "Lavender",
       "icon": "squash/icon.svg",
       "resources": [
@@ -1309,6 +2011,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "squash/squash-1.1.0-linux-aarch64.lavenderplugin",
+              "bytes": 8489,
+              "sha256": "704ee5f6338136b3ac1f607b2afd8f8d89a05dbcf551ae0327fda9a0c68843f3"
+            },
+            "linux-x86_64": {
+              "file": "squash/squash-1.1.0-linux-x86_64.lavenderplugin",
+              "bytes": 8489,
+              "sha256": "704ee5f6338136b3ac1f607b2afd8f8d89a05dbcf551ae0327fda9a0c68843f3"
+            },
+            "macos-aarch64": {
+              "file": "squash/squash-1.1.0-macos-aarch64.lavenderplugin",
+              "bytes": 8489,
+              "sha256": "704ee5f6338136b3ac1f607b2afd8f8d89a05dbcf551ae0327fda9a0c68843f3"
+            },
+            "macos-x86_64": {
+              "file": "squash/squash-1.1.0-macos-x86_64.lavenderplugin",
+              "bytes": 8489,
+              "sha256": "704ee5f6338136b3ac1f607b2afd8f8d89a05dbcf551ae0327fda9a0c68843f3"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "packages": {
@@ -1340,6 +2067,7 @@
       "id": "templates",
       "name": "Templates",
       "description": "Save the replies you write again and again. Insert them from compose, the command palette or a ;shortcut, with the name and date filled in.",
+      "category": "writing",
       "maker": "Lavender",
       "icon": "templates/icon.svg",
       "resources": [
@@ -1350,6 +2078,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "templates/templates-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 44379,
+              "sha256": "d624fa72eb934edff4b901656a0b3ee1637ed67fd263265f5add93c6c9f9f953"
+            },
+            "linux-x86_64": {
+              "file": "templates/templates-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 44379,
+              "sha256": "d624fa72eb934edff4b901656a0b3ee1637ed67fd263265f5add93c6c9f9f953"
+            },
+            "macos-aarch64": {
+              "file": "templates/templates-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 44379,
+              "sha256": "d624fa72eb934edff4b901656a0b3ee1637ed67fd263265f5add93c6c9f9f953"
+            },
+            "macos-x86_64": {
+              "file": "templates/templates-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 44379,
+              "sha256": "d624fa72eb934edff4b901656a0b3ee1637ed67fd263265f5add93c6c9f9f953"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
@@ -1406,6 +2159,7 @@
       "id": "themes",
       "name": "Themes",
       "description": "Colour themes for Lavender: Cozy Night, Iris, Sage, Butter and High contrast. Every one passes the contrast check, light and dark.",
+      "category": "fun",
       "maker": "Lavender",
       "icon": "themes/icon.svg",
       "resources": [
@@ -1413,6 +2167,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "themes/themes-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 9105,
+              "sha256": "2117d9d07313420773f879475f309975683497e87cde2b02773813dfb58ae518"
+            },
+            "linux-x86_64": {
+              "file": "themes/themes-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 9105,
+              "sha256": "2117d9d07313420773f879475f309975683497e87cde2b02773813dfb58ae518"
+            },
+            "macos-aarch64": {
+              "file": "themes/themes-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 9105,
+              "sha256": "2117d9d07313420773f879475f309975683497e87cde2b02773813dfb58ae518"
+            },
+            "macos-x86_64": {
+              "file": "themes/themes-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 9105,
+              "sha256": "2117d9d07313420773f879475f309975683497e87cde2b02773813dfb58ae518"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1444,6 +2223,7 @@
       "id": "time-capsule",
       "name": "Time capsule",
       "description": "Write to future you. Seal a letter for a month, a year or a day you pick, and it lands in your inbox that morning. On quiet days it remembers what your inbox held a year ago.",
+      "category": "writing",
       "maker": "Lavender",
       "icon": "time-capsule/icon.svg",
       "resources": [
@@ -1456,6 +2236,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.2",
+          "packages": {
+            "linux-aarch64": {
+              "file": "time-capsule/time-capsule-1.0.2-linux-aarch64.lavenderplugin",
+              "bytes": 10783,
+              "sha256": "ce3283c08a566359f527a3b2822d04f804679cfcefdb8de6df9ae589e8152598"
+            },
+            "linux-x86_64": {
+              "file": "time-capsule/time-capsule-1.0.2-linux-x86_64.lavenderplugin",
+              "bytes": 10783,
+              "sha256": "ce3283c08a566359f527a3b2822d04f804679cfcefdb8de6df9ae589e8152598"
+            },
+            "macos-aarch64": {
+              "file": "time-capsule/time-capsule-1.0.2-macos-aarch64.lavenderplugin",
+              "bytes": 10783,
+              "sha256": "ce3283c08a566359f527a3b2822d04f804679cfcefdb8de6df9ae589e8152598"
+            },
+            "macos-x86_64": {
+              "file": "time-capsule/time-capsule-1.0.2-macos-x86_64.lavenderplugin",
+              "bytes": 10783,
+              "sha256": "ce3283c08a566359f527a3b2822d04f804679cfcefdb8de6df9ae589e8152598"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "packages": {
@@ -1487,6 +2292,7 @@
       "id": "unsubscribe",
       "name": "Unsubscribe",
       "description": "Every newsletter and mailing list that wrote to you in the last 90 days, with how much they send and when you last opened one. Unsubscribe and sweep in bulk.",
+      "category": "safety",
       "maker": "Lavender",
       "icon": "unsubscribe/icon.svg",
       "resources": [
@@ -1495,6 +2301,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.0.3",
+          "packages": {
+            "linux-aarch64": {
+              "file": "unsubscribe/unsubscribe-1.0.3-linux-aarch64.lavenderplugin",
+              "bytes": 44583,
+              "sha256": "250893820089f67914addf753505aaba6d20abc32a3c22e3c08eaaa0268d4cc9"
+            },
+            "linux-x86_64": {
+              "file": "unsubscribe/unsubscribe-1.0.3-linux-x86_64.lavenderplugin",
+              "bytes": 44583,
+              "sha256": "250893820089f67914addf753505aaba6d20abc32a3c22e3c08eaaa0268d4cc9"
+            },
+            "macos-aarch64": {
+              "file": "unsubscribe/unsubscribe-1.0.3-macos-aarch64.lavenderplugin",
+              "bytes": 44583,
+              "sha256": "250893820089f67914addf753505aaba6d20abc32a3c22e3c08eaaa0268d4cc9"
+            },
+            "macos-x86_64": {
+              "file": "unsubscribe/unsubscribe-1.0.3-macos-x86_64.lavenderplugin",
+              "bytes": 44583,
+              "sha256": "250893820089f67914addf753505aaba6d20abc32a3c22e3c08eaaa0268d4cc9"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
