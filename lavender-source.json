@@ -3,7 +3,7 @@
   "name": "Lavender",
   "description": "Plugins made by the people who make Lavender.",
   "key": "5BpoIMhBQ6xmWGQLPQ2/PgMegD/gPO6Ir3rB1SDkXvo=",
-  "serial": 1798617637,
+  "serial": 1798620323,
   "plugins": [
     {
       "id": "attachments",
@@ -1495,7 +1495,7 @@
     {
       "id": "relay-cloudflare",
       "name": "Cloudflare Email Sending",
-      "description": "Send your own domains' mail through Cloudflare Email Sending, the partner of Email Routing. Works from a home server behind a tunnel: nothing needs port 25. Lavender signs every message with your domain's DKIM keys first.",
+      "description": "Send your own domains' mail through Cloudflare, by a small Worker in your account. One Allow sets it up; no key is kept, and nothing needs port 25. Cloudflare's free plan reaches only addresses you confirmed there; its paid plan reaches anyone.",
       "category": "accounts",
       "maker": "Lavender",
       "icon": "relay-cloudflare/icon.svg",
@@ -1504,6 +1504,31 @@
       ],
       "protocol": 1,
       "versions": [
+        {
+          "version": "1.1.0",
+          "packages": {
+            "linux-aarch64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.1.0-linux-aarch64.lavenderplugin",
+              "bytes": 12082,
+              "sha256": "57a4be8db28050ced48f04797d33933cd5c9635be625898de826d87c13922b9d"
+            },
+            "linux-x86_64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.1.0-linux-x86_64.lavenderplugin",
+              "bytes": 12082,
+              "sha256": "57a4be8db28050ced48f04797d33933cd5c9635be625898de826d87c13922b9d"
+            },
+            "macos-aarch64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.1.0-macos-aarch64.lavenderplugin",
+              "bytes": 12082,
+              "sha256": "57a4be8db28050ced48f04797d33933cd5c9635be625898de826d87c13922b9d"
+            },
+            "macos-x86_64": {
+              "file": "relay-cloudflare/relay-cloudflare-1.1.0-macos-x86_64.lavenderplugin",
+              "bytes": 12082,
+              "sha256": "57a4be8db28050ced48f04797d33933cd5c9635be625898de826d87c13922b9d"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "packages": {
