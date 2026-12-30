@@ -92,6 +92,9 @@ function filter() {
     item.hidden = !(item.textContent.toLowerCase().includes(wanted) && (!kind || item.dataset.kind === kind));
     count += !item.hidden;
   }
+  for (const shelf of document.querySelectorAll(".shelf")) shelf.hidden = !shelf.querySelector(".item:not([hidden])");
+  const shelfNav = document.querySelector(".shelfnav");
+  if (shelfNav) shelfNav.hidden = !!wanted;
   const none = document.getElementById("none");
   if (none) none.hidden = count > 0;
   const clear = document.querySelector(".finder .clear");

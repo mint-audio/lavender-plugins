@@ -2,6 +2,18 @@
 // (plugin.json inside its signed package), and versions, platforms and sizes from the signed list.
 // A plugin without words here still gets a card and a page, with its manifest's description.
 
+/** The shelves of Lavender's own Plugins page, in its order (packages/client/src/plugin-categories.ts there). */
+export const SHELVES = [
+  ["apothecary", "Apothecary apps", "Your other apps, linked with one press."],
+  ["accounts", "Accounts and delivery", "Signing in to mail, and getting yours delivered."],
+  ["safety", "Spam and privacy", "Who gets in, and who gets your address."],
+  ["writing", "Writing", "Less typing."],
+  ["flow", "Keeping up", "Fewer interruptions, nothing forgotten."],
+  ["mail", "Inside your mail", "What is hidden in messages, made useful."],
+  ["fun", "Look and fun", "Colours, sounds and small rewards."],
+  ["other", "Other", ""],
+];
+
 export const words = {
   "lavender-spam": {
     short: "Spam and phishing kept out, with the reasons in plain words.",
